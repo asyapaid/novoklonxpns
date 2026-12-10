@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan 5 — Bench Protocol, Materials and Reagents</title>
+<meta name="claude:search" content="A laboratory bench protocol for Plan 5 of a soil microbiology study: isolating phosphate, nitrogen, zinc and silicate beneficial microbes from tropical peat and paddy soil using the NOVOLAB method sheets with three altered mineral substrates. Tabs hold the step-by-step procedure by week, a materials and apparatus list, reagents and media recipes with solution preparation, a printable procedure flowchart, and the plate and volume budget with declared method departures. Looks like a lab notebook: warm paper, ruled tables, monospace figures.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1D2733; --mut:#6A7482; --paper:#FBF8F0; --paper2:#FFFDF8; --paper3:#EFE7D4;
+  --line:#1D2733; --rule:#D8D0BC; --teal:#1C6B66; --tealS:#D5E7E3;
+  --ochre:#B87D0E; --ochreS:#F5E1B0; --coral:#D2553D; --coralS:#FBE6E0;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--paper);
+  background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gradient(90deg,var(--rule) 1px,transparent 1px);
+  background-size:28px 28px; background-blend-mode:normal;
+  color:var(--ink); font:400 15px/1.6 Inter,system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{content:"";position:fixed;inset:0;background:var(--paper);opacity:.88;pointer-events:none;z-index:0}
+.wrap{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:0 20px 80px}
+h1,h2,h3,h4{font-family:Spectral,Georgia,serif;font-weight:600;margin:0}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+b,strong{font-weight:600}
+
+header{padding:34px 0 0}
+.eyebrow{font:600 11px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:34px;line-height:1.15;margin:12px 0 8px}
+.sub{color:var(--mut);max-width:70ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{font:600 11px/1 "IBM Plex Mono",monospace;letter-spacing:.06em;padding:7px 10px;background:var(--paper3);border:1px solid var(--line)}
+.chip.alt{background:var(--ochreS)} .chip.ok{background:var(--tealS)}
+
+nav{position:sticky;top:0;z-index:5;margin:26px 0 0;padding:10px 0;background:var(--paper);border-bottom:2px solid var(--line);
+  display:flex;gap:6px;flex-wrap:wrap}
+nav button{font:600 12px/1 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;
+  padding:10px 13px;background:transparent;border:1px solid transparent;color:var(--mut);cursor:pointer}
+nav button:hover{color:var(--ink);background:var(--paper3)}
+nav button[aria-selected=true]{background:var(--ink);color:var(--paper2);border-color:var(--ink)}
+
+section[hidden]{display:none}
+section{padding-top:28px}
+h2{font-size:24px;margin:34px 0 4px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2:first-of-type{margin-top:8px}
+h3{font-size:17px;margin:26px 0 8px}
+p{margin:10px 0}
+.lede{color:var(--mut);margin-bottom:4px}
+
+.part{margin-top:30px;border:1px solid var(--line);background:var(--paper2)}
+.part>.ph{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--paper3)}
+.part>.ph .num{font:600 12px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;padding:5px 8px;background:var(--ink);color:var(--paper2)}
+.part>.ph h3{margin:0;font-size:18px}
+.part>.ph .when{margin-left:auto;font:400 12px/1 "IBM Plex Mono",monospace;color:var(--mut)}
+.part>.body{padding:6px 16px 18px}
+
+ol.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+ol.steps>li{counter-increment:s;position:relative;padding:12px 0 12px 42px;border-bottom:1px solid var(--rule)}
+ol.steps>li:last-child{border-bottom:0}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:13px;width:28px;text-align:center;
+  font:600 12px/20px "IBM Plex Mono",monospace;border:1px solid var(--line);background:var(--paper)}
+ol.steps ul{margin:7px 0 0;padding-left:18px}
+ol.steps ul li{margin:3px 0}
+
+.k{display:inline-block;font-family:"IBM Plex Mono",monospace;font-weight:600;background:var(--paper3);padding:1px 5px;border-bottom:1px solid var(--rule)}
+.warn{display:block;margin:8px 0 0;padding:8px 11px;background:var(--coralS);border-left:3px solid var(--coral);font-size:14px}
+.warn::before{content:"\26A0  ";font-weight:600}
+.note{display:block;margin:8px 0 0;padding:8px 11px;background:var(--tealS);border-left:3px solid var(--teal);font-size:14px}
+.altbox{display:block;margin:8px 0 0;padding:8px 11px;background:var(--ochreS);border-left:3px solid var(--ochre);font-size:14px}
+.altbox::before{content:"ALTERED \00b7 ";font:600 11px/1 "IBM Plex Mono",monospace;letter-spacing:.08em}
+
+table{width:100%;border-collapse:collapse;margin:14px 0 6px;background:var(--paper2);font-size:14px}
+caption{text-align:left;font:600 11px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);padding-bottom:8px}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{border-bottom:2px solid var(--line);font:600 11px/1.3 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+tbody tr:last-child td{border-bottom:1px solid var(--line)}
+td.n,th.n{font-family:"IBM Plex Mono",monospace;white-space:nowrap}
+tr.sum td{font-weight:600;background:var(--paper3)}
+.tag{display:inline-block;font:600 10px/1 "IBM Plex Mono",monospace;letter-spacing:.07em;padding:4px 6px;background:var(--paper3);border:1px solid var(--rule)}
+.tag.alt{background:var(--ochreS);border-color:var(--ochre)}
+.tag.ok{background:var(--tealS);border-color:var(--teal)}
+.tag.buy{background:var(--coralS);border-color:var(--coral)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+.card{border:1px solid var(--line);background:var(--paper2);padding:13px 15px}
+.card .big{font:600 26px/1 "IBM Plex Mono",monospace}
+.card .lbl{font-size:13px;margin-top:5px}
+.card .sm{font-size:12px;color:var(--mut);margin-top:3px}
+
+.rx{border:1px solid var(--line);background:var(--paper2);margin:16px 0}
+.rx>h4{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;padding:11px 15px;margin:0;border-bottom:1px solid var(--line);font-size:16px}
+.rx>h4 .ref{margin-left:auto;font:400 12px/1 "IBM Plex Mono",monospace;color:var(--mut)}
+.rx>div{padding:4px 15px 14px}
+.rx table{margin-top:10px}
+
+.howstep{padding:16px 0 14px;border-bottom:1px solid var(--rule)}
+.howstep:last-child{border-bottom:0}
+.howstep:target{background:var(--tealS);box-shadow:-14px 0 0 var(--tealS),14px 0 0 var(--tealS)}
+.howstep h4{display:flex;gap:11px;align-items:baseline;margin:0 0 9px;font-size:17px}
+.howstep h4 .sn{flex:none;font:600 11px/18px "IBM Plex Mono",monospace;min-width:24px;text-align:center;
+  background:var(--ink);color:var(--paper2);padding:0 5px}
+.condrow{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:10px}
+.cnd{font:400 12px/1.3 "IBM Plex Mono",monospace;padding:5px 8px;background:var(--paper3);border:1px solid var(--rule)}
+.cnd b{font-weight:600;color:var(--teal)}
+ol.acts{margin:0;padding-left:21px}
+ol.acts>li{padding:3px 0}
+p.why{margin:10px 0 0;font-size:14px;color:var(--mut)}
+p.why .wl{font:600 10px/1 "IBM Plex Mono",monospace;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--teal);margin-right:8px}
+td .sp{display:block;font-size:12.5px;color:var(--mut);margin-top:2px}
+@keyframes hitflash{0%{background:var(--tealS)}100%{background:transparent}}
+.howstep.hit{animation:hitflash 1.4s ease-out}
+.simbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:16px 0 10px}
+.simbtn{font:600 12px/1 "IBM Plex Mono",monospace;letter-spacing:.06em;padding:11px 14px;
+  background:var(--ink);color:var(--paper2);text-decoration:none;border:1px solid var(--line)}
+.simbtn:hover{background:var(--teal)}
+.simnote{font:400 12px/1 "IBM Plex Mono",monospace;color:var(--mut)}
+.vidframe{border:1px solid var(--line);background:#1D2733;margin:4px 0 10px}
+.vidframe video{display:block;width:100%;height:auto}
+.simframe{border:1px solid var(--line);background:var(--paper2);height:min(78vh,860px);min-height:560px}
+.simframe iframe{display:block;width:100%;height:100%;border:0}
+.fb[data-go]{cursor:pointer}
+.fb[data-go]:hover{background:var(--tealS);border-color:var(--teal)}
+.fb[data-go]:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.flowgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:16px}
+.col h4{font:600 10px/1 "IBM Plex Mono",monospace;letter-spacing:.09em;padding:7px 8px;background:var(--ink);color:var(--paper2);margin:0 0 4px}
+.col .ct{font-family:Spectral,serif;font-size:13px;font-weight:600;margin:0 0 9px;min-height:34px}
+.fb{border:1px solid var(--line);background:var(--paper2);padding:8px 9px;margin-bottom:17px;position:relative;font-size:12.5px;line-height:1.35}
+.fb:not(:last-child)::after{content:"";position:absolute;left:50%;bottom:-14px;width:1px;height:11px;background:var(--ink)}
+.fb:not(:last-child)::before{content:"";position:absolute;left:calc(50% - 3px);bottom:-14px;border:3px solid transparent;border-top-color:var(--ink);transform:translateY(11px)}
+.fb .c{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--mut);display:block;margin-top:3px}
+.fb.dec{border-style:dashed;background:var(--ochreS)}
+.fb.ok{background:var(--tealS)}
+
+footer{margin-top:50px;padding-top:18px;border-top:2px solid var(--line);font-size:13px;color:var(--mut)}
+footer a{color:var(--teal)}
+@media (max-width:860px){.flowgrid{grid-template-columns:repeat(2,1fr)}h1{font-size:27px}}
+@media (max-width:560px){.flowgrid{grid-template-columns:1fr}nav{gap:3px}nav button{padding:9px 9px;font-size:11px}}
+@media print{
+  body::before{display:none}body{background:#fff}
+  nav{display:none}section[hidden]{display:block !important}
+  #sim,.vidframe{display:none !important}
+  footer{break-before:avoid}
+  .part,.rx,.fb,table{break-inside:avoid}
+  h2{break-before:page}h2:first-of-type{break-before:auto}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">Novoklon × Politeknik Nilai · working plan 5</div>
+  <h1>Adapted NOVOLAB isolation — bench protocol</h1>
+  <p class="sub">The NOVOLAB architecture exactly as written, with three insoluble minerals substituted so that the plates stay readable at tropical peat and paddy pH. Step-by-step procedure, materials, apparatus, reagents, solutions and the procedure flowchart.</p>
+  <div class="meta">
+    <span class="chip">PSB-01 · NFB-01 · ZSB-01 · SISB-01 rev 1.1</span>
+    <span class="chip alt">3 altered recipes</span>
+    <span class="chip ok">§6 · §8 · §9 unchanged</span>
+    <span class="chip">10 December 2026</span>
+  </div>
+</header>
+
+<nav role="tablist">
+  <button role="tab" aria-selected="true" data-t="proc">Procedure</button>
+  <button role="tab" aria-selected="false" data-t="vid">Video</button>
+  <button role="tab" aria-selected="false" data-t="sim">Simulation</button>
+  <button role="tab" aria-selected="false" data-t="how">Step-by-step</button>
+  <button role="tab" aria-selected="false" data-t="mat">Materials &amp; apparatus</button>
+  <button role="tab" aria-selected="false" data-t="rea">Reagents &amp; solutions</button>
+  <button role="tab" aria-selected="false" data-t="flow">Flowchart</button>
+  <button role="tab" aria-selected="false" data-t="cost">Quantity &amp; cost</button>
+  <button role="tab" aria-selected="false" data-t="bud">Budget &amp; declarations</button>
+</nav>
+
+<!-- ============================ VIDEO ============================ -->
+<section id="vid" hidden>
+  <h2>Project walkthrough</h2>
+  <p class="lede">Two and a half minutes on what this project does and why, from the artefact that
+  forced the design to the handover at week 18. Narrated. Best watched before reading the procedure.</p>
+  <div class="simbar">
+    <a class="simbtn" href="walkthrough.mp4" target="_blank" rel="noopener">Open the MP4 &#8599;</a>
+    <span class="simnote">2:32 &middot; 1920 &times; 1080 &middot; 7 MB &middot; English narration</span>
+  </div>
+  <div class="vidframe">
+    <video controls preload="metadata" poster="walkthrough-poster.jpg" playsinline>
+      <source src="walkthrough.mp4" type="video/mp4">
+      Your browser cannot play this file. Use the download link above.
+    </video>
+  </div>
+  <table>
+    <caption>What is on screen, and when</caption>
+    <thead><tr><th class="n">In</th><th>Shot</th><th>The point of it</th></tr></thead>
+    <tbody>
+      <tr><td class="mono n">0:00</td><td>Four functions, two soils</td><td>What is being isolated, and from where.</td></tr>
+      <tr><td class="mono n">0:06</td><td><b>The artefact</b></td><td>Why a neutral-plate method cannot simply be run at acid pH. This is the argument for the whole project.</td></tr>
+      <tr><td class="mono n">0:25</td><td>The three swaps</td><td>AlPO₄, Zn₃(PO₄)₂, carbonate-free Jensen's — and the longer list of what did <b>not</b> change.</td></tr>
+      <tr><td class="mono n">0:42</td><td>Week 0</td><td>Read, weigh safely, agree the declaration before anything is poured.</td></tr>
+      <tr><td class="mono n">0:50</td><td>Week 1 · media</td><td>The five media steps, the acid fork, and the uninoculated blanks that qualify each medium.</td></tr>
+      <tr><td class="mono n">1:12</td><td>Week 2 · isolation</td><td>Soil pH sets the plate pH. Suspension, dilution, 600 primary plates.</td></tr>
+      <tr><td class="mono n">1:35</td><td>Weeks 3–6 · purify</td><td>Three streak rounds to one morphology; two vials in two freezers.</td></tr>
+      <tr><td class="mono n">1:50</td><td>Weeks 6–14 · the result</td><td>The pH profile, the paired screen, and why no halo is <b>SI 1.0</b> and not zero.</td></tr>
+      <tr><td class="mono n">2:14</td><td>Weeks 14–18 · handover</td><td>Rank, declare in plain words, two slopes and a manifest.</td></tr>
+      <tr><td class="mono n">2:27</td><td>Close</td><td>18 weeks, 1,570 plates, 65 isolates.</td></tr>
+    </tbody>
+  </table>
+  <span class="note">The narration is synthesised, not a recording of anyone on the project. If the
+  video is shown to an audience outside the collaboration, say so.</span>
+</section>
+
+<!-- ============================ SIMULATION ============================ -->
+<section id="sim" hidden>
+  <h2>Interactive pre-lab briefing</h2>
+  <p class="lede">The same procedure as a walkthrough: one screen per step, with Kak Mira and Danish
+  at the bench. Use <b>Next</b> to move through it, or open its own flowchart and click any box to
+  jump. English and Bahasa Melayu, and it remembers which soil you picked.</p>
+  <div class="simbar">
+    <a class="simbtn" href="briefing.html" target="_blank" rel="noopener">Open in a new tab &#8599;</a>
+    <span class="simnote">28 screens &middot; peat and paddy &middot; EN / BM</span>
+  </div>
+  <div class="simframe"><iframe src="briefing.html" title="Plan 5 pre-lab briefing" loading="lazy"></iframe></div>
+</section>
+
+<!-- ============================ STEP BY STEP ============================ -->
+<section id="how" hidden>
+  <h2>Step-by-step: how to do it</h2>
+  <p class="lede">Every screen of the pre-lab briefing, written out. This is the same content you see in the simulation — the actions in order, what to watch for, and why the step exists. Click any box in the <b>Flowchart</b> tab to jump straight to the matching step here.</p>
+  <div class="part">
+    <div class="ph"><span class="num">START</span><h3>Soil, safety and the central idea</h3><span class="when">Before week 1</span></div>
+    <div class="body">
+      <div class="howstep" id="s1">
+        <h4><span class="sn">01</span>Which soil are you working on?</h4>
+      </div>
+      <div class="howstep" id="s2">
+        <h4><span class="sn">02</span>What Plan 5 is</h4>
+        <div class="condrow"><span class="cnd"><b>Architecture</b> NOVOLAB, unchanged</span><span class="cnd"><b>Altered</b> 3 of 4 media</span><span class="cnd"><b>Declared under</b> §7 variant clause</span></div>
+        <ol class="acts"><li>Read all four NOVOLAB sheets before week 1.</li><li>Note that §6, §8 and §9 are followed <b>exactly</b>.</li><li>Note the <b>three</b> altered recipes.</li></ol>
+        <p class="why"><span class="wl">Why</span>Plan 5 narrows the departure to the recipe, so the rest of the method carries its own authority.</p>
+      </div>
+      <div class="howstep" id="s3">
+        <h4><span class="sn">03</span>Safety first</h4>
+        <ol class="acts"><li>Weigh <b>AlPO₄</b> and <b>Zn₃(PO₄)₂</b> in a fume hood.</li><li>Gloves and goggles for <b>HCl</b> and <b>NaOH</b>.</li><li>Add acid <b>into</b> water, never the reverse.</li><li>Autoclave every culture before disposal.</li></ol>
+        <span class="warn">Do NOT pour zinc plate waste down the sink: chemical waste.</span>
+        <span class="warn">Treat all soil and all isolates as unknown risk.</span>
+        <p class="why"><span class="wl">Why</span>Nothing in these soils is identified yet, so BSL-1 practice applies to the whole collection.</p>
+      </div>
+      <div class="howstep" id="s4">
+        <h4><span class="sn">04</span>Why the mineral is swapped</h4>
+        <div class="condrow"><span class="cnd"><b>Both plates</b> UNINOCULATED</span><span class="cnd"><b>Ca₃(PO₄)₂ clears below</b> about pH 5</span><span class="cnd"><b>AlPO₄</b> stays insoluble</span></div>
+        <ol class="acts"><li>Move the slider from <b>pH 7</b> down to <b>pH 3.5</b>.</li><li>Watch the <b>standard</b> plate clear with no organism.</li><li>Confirm the <b>AlPO₄</b> plate stays opaque.</li></ol>
+        <span class="warn">A plate that clears by itself reports nothing at all.</span>
+        <span class="altbox">In acid soils phosphorus is fixed as aluminium and iron phosphates, not calcium phosphate. So the altered medium is closer to the field than the standard one. That is the scientific core of Plan 5, not a workaround.</span>
+        <p class="why"><span class="wl">Why</span>Acid soils fix phosphorus as aluminium and iron phosphate, so AlPO₄ is both readable and more realistic.</p>
+      </div>
+    </div>
+  </div>
+  <div class="part">
+    <div class="ph"><span class="num">WEEK 1 · MEDIA</span><h3>Prepare and qualify the four media</h3><span class="when">Week 1</span></div>
+    <div class="body">
+      <div class="howstep" id="s5">
+        <h4><span class="sn">05</span>Qualify each altered medium</h4>
+        <div class="condrow"><span class="cnd"><b>When</b> week 1</span><span class="cnd"><b>What</b> uninoculated plates only</span><span class="cnd"><b>Decision</b> readable or not</span></div>
+        <ol class="acts"><li>Pour each altered medium and keep <b>uninoculated</b> plates.</li><li>Incubate them to the <b>read day</b> of that medium.</li><li>Reject any medium whose blank <b>clears or drifts</b>.</li><li>Record the decision in the batch record.</li></ol>
+        <span class="warn">Decide in week 1, NOT from the data in week 10.</span>
+        <span class="altbox">The failure mode is finding this out in week 10, when the data is already collected and nobody can tell a biological halo from a chemical one.</span>
+        <p class="why"><span class="wl">Why</span>A medium that cannot hold its mineral cannot tell biology from chemistry, however good the organism is.</p>
+      </div>
+      <div class="howstep" id="s6">
+        <h4><span class="sn">06</span>Pikovskaya with aluminium phosphate</h4>
+        <div class="condrow"><span class="cnd"><b>Substituted</b> AlPO₄ 5 g/L</span><span class="cnd"><b>Plate pH</b> peat 4.5 · paddy 5.5</span><span class="cnd"><b>Temperature</b> 28 °C</span><span class="cnd"><b>Endpoint</b> Day 7</span></div>
+        <ol class="acts"><li>Dissolve dextrose, yeast extract and the soluble salts.</li><li>Add <b>100 µL</b> of each trace-salt stock.</li><li>Add <b>aluminium phosphate, 5 g/L</b>, and mix thoroughly.</li><li>Add agar, heat to dissolve, make to <b>1,000 mL</b>.</li><li>Autoclave <b>121 °C, 15 min</b> at temperature, cool to <b>50 °C</b>.</li><li>Acidify with sterile acid to your plate pH, then pour.</li></ol>
+        <span class="warn">Do NOT autoclave an already acidified medium.</span>
+        <span class="warn">Make the FeSO₄ trace stock FRESH for every batch.</span>
+        <p class="why"><span class="wl">Why</span>Autoclaving at low pH hydrolyses the agar and the plate will not set properly.</p>
+      </div>
+      <div class="howstep" id="s7">
+        <h4><span class="sn">07</span>Jensen&#x27;s: standard and carbonate-free</h4>
+        <div class="condrow"><span class="cnd"><b>Standard version</b> as-prepared pH, with CaCO₃</span><span class="cnd"><b>Altered version</b> no CaCO₃, 50 mM MES, pH 5.5</span><span class="cnd"><b>Nitrogen</b> none, in both</span><span class="cnd"><b>Temperature</b> 30 °C</span></div>
+        <ol class="acts"><li>Pour the <b>standard</b> batch: CaCO₃ <b>2 g/L</b>, as-prepared pH, no adjustment.</li><li>Pour the <b>altered</b> batch: <b>omit</b> the CaCO₃.</li><li>Buffer the altered batch with <b>50 mM MES</b>, pH <b>5.5</b>.</li><li>Confirm the set pH on a sacrificial plate from <b>each</b> batch.</li><li>Re-check a plate at the <b>end</b> of incubation for drift.</li></ol>
+        <span class="warn">NEVER acidify the standard Jensen’s.</span>
+        <span class="warn">Expect a thin recovery on the acid version: report it as a finding.</span>
+        <span class="altbox">The medium&#x27;s selective principle is the absence of combined nitrogen, not the carbonate. Removing the carbonate keeps the selection intact and lets the pH hold. Say that in the report.</span>
+        <p class="why"><span class="wl">Why</span>The selective principle is the absence of combined nitrogen, not the carbonate, so removing the carbonate keeps the selection intact.</p>
+      </div>
+      <div class="howstep" id="s8">
+        <h4><span class="sn">08</span>Zinc agar with zinc phosphate</h4>
+        <div class="condrow"><span class="cnd"><b>Substituted</b> zinc phosphate 1 g/L</span><span class="cnd"><b>Plate pH</b> 5.5 on both soils</span><span class="cnd"><b>Primary record</b> Day 4</span><span class="cnd"><b>Confirmation</b> liquid assay, mandatory</span></div>
+        <ol class="acts"><li>Dissolve the glucose and soluble salts.</li><li>Add <b>zinc phosphate, 1 g/L</b>, and disperse thoroughly.</li><li>Add agar, heat to dissolve, make to <b>1,000 mL</b>.</li><li>Set the pH to <b>5.5</b>. Do not go lower on this medium.</li><li>Keep the suspension even while pouring.</li></ol>
+        <span class="warn">pH 5.5 on BOTH soils: never 4.5 here.</span>
+        <span class="warn">If the blank clears by Day 4, move this medium to the as-prepared pH.</span>
+        <span class="altbox">This is the weakest medium in Plan 5. Zinc phosphate is less acid-soluble than zinc oxide, but it is not insoluble. If the blanks clear by Day 4, move zinc to the as-prepared pH and say so.</span>
+        <p class="why"><span class="wl">Why</span>Zinc oxide is amphoteric and clears below about pH 6; zinc phosphate is markedly less acid-soluble.</p>
+      </div>
+      <div class="howstep" id="s9">
+        <h4><span class="sn">09</span>Silicate: acid R2A</h4>
+        <div class="condrow"><span class="cnd"><b>Primary recovery</b> R2A at pH 4.5 / 5.5</span><span class="cnd"><b>Screening medium</b> silicate agar, as-prepared</span><span class="cnd"><b>Light</b> DARKNESS</span><span class="cnd"><b>Declared?</b> No — inside the method</span></div>
+        <ol class="acts"><li><b>1.</b> Dissolve <b>R2A</b> powder in distilled water; make up to <b>1,000 mL</b>.</li><li><b>2.</b> Autoclave <b>121 °C, 15 min</b>, then cool in a water bath to <b>50 °C</b>.</li><li><b>3.</b> Stir in <b>1 M HCl drop by drop</b> until the meter reads your plate pH.</li><li><b>4.</b> Make <b>silicate agar</b> the same way, but add <b>no acid at all</b>.</li><li><b>5.</b> Pour both, then incubate the silicate plates in <b>darkness</b>, 28 °C, <b>7 days</b>.</li></ol>
+        <span class="warn">Do NOT acidify the silicate agar: trisilicate weathers and fakes a halo.</span>
+        <span class="warn">Weak growth on silicate agar is INCONCLUSIVE, not negative.</span>
+        <span class="altbox">SISB-01 permits &quot;tryptic soy agar or another suitable general bacterial medium&quot;, and its §7 permits plates at the study-assigned pH. So the acid R2A recovery plate is inside the method, and it is also exactly the general acid-adapted collection Plan 2 departs from three sheets to build.</span>
+        <p class="why"><span class="wl">Why</span>SISB-01 already permits a general recovery medium and plates at the study pH, so these plates need no declaration at all.</p>
+      </div>
+      <div class="howstep" id="s10">
+        <h4><span class="sn">10</span>Pour and verify every batch</h4>
+        <div class="condrow"><span class="cnd"><b>Per dish</b> 20 mL · about 50 plates per litre</span><span class="cnd"><b>pH measured on</b> a set sacrificial plate</span><span class="cnd"><b>Accept within</b> 0.2 units of target</span><span class="cnd"><b>Storage</b> 4 °C, inverted, 14 days max</span></div>
+        <ol class="acts"><li>Pour <b>20 mL</b> per 90 mm dish, about <b>50 plates per litre</b>.</li><li>Swirl the flask <b>every few plates</b>.</li><li>Label medium, batch number, pH and date.</li><li>Measure the pH on a <b>set</b> sacrificial plate.</li><li>Accept within <b>0.2 units</b> of target; store at <b>4 °C</b>, max <b>14 days</b>.</li></ol>
+        <span class="warn">Fails pH or sterility: discard the whole batch.</span>
+        <span class="altbox">Aluminium phosphate, zinc phosphate and magnesium trisilicate all settle. If you do not swirl, your first and last plates are different media.</span>
+        <p class="why"><span class="wl">Why</span>A 0.5 unit drift turns a pH 4.5 experiment into a pH 5.0 experiment, which is a different experiment.</p>
+      </div>
+    </div>
+  </div>
+  <div class="part">
+    <div class="ph"><span class="num">WEEK 2 · PART A</span><h3>Primary isolation, four media</h3><span class="when">Week 2</span></div>
+    <div class="body">
+      <div class="howstep" id="s11">
+        <h4><span class="sn">11</span>Receive and record</h4>
+        <div class="condrow"><span class="cnd"><b>Hold at</b> 4 °C, never frozen</span><span class="cnd"><b>Process within</b> 48 hours</span><span class="cnd"><b>Record</b> code, source, soil type, condition, date</span></div>
+        <ol class="acts"><li>Register code, source, soil type, condition and date.</li><li>Hold at <b>4 °C</b>. Do <b>not</b> freeze.</li><li>Process within <b>48 hours</b>.</li><li>Keep peat and paddy physically separate.</li></ol>
+        <span class="warn">Longer than 48 h: record it as a deviation.</span>
+        <p class="why"><span class="wl">Why</span>Counts and community shift once soil sits warm and wet, and nothing on the plate will show you that it happened.</p>
+      </div>
+      <div class="howstep" id="s12">
+        <h4><span class="sn">12</span>Soil pH and moisture</h4>
+        <div class="condrow"><span class="cnd"><b>Ratio</b> 10 g : 25 mL in water (1 : 2.5)</span><span class="cnd"><b>Sieve to</b> 2 mm, air-dried</span><span class="cnd"><b>Moisture</b> 105 °C for 24 h</span><span class="cnd"><b>Your plate pH</b> () =&gt; PH()</span></div>
+        <ol class="acts"><li>Air-dry <b>20 g</b>, sieve to <b>2 mm</b>.</li><li>Mix <b>10 g</b> soil + <b>25 mL</b> distilled water (<b>1 : 2.5</b>).</li><li>Stir on and off <b>30 min</b>, stand <b>30 min</b>, read the supernatant.</li><li>Dry <b>10 g</b> field-moist soil at <b>105 °C</b> for <b>24 h</b>, reweigh.</li></ol>
+        <span class="warn">Plate each soil type at ONE pH, not one pH per sample.</span>
+        <span class="altbox">Peat is plated above its field pH because a plate at pH 3 will not set reliably. The pH profile later is what catches an isolate that cannot work at field pH.</span>
+        <p class="why"><span class="wl">Why</span>Peat is plated above its field pH because agar will not set reliably at pH 3; the pH profile catches what that costs you.</p>
+      </div>
+      <div class="howstep" id="s13">
+        <h4><span class="sn">13</span>Suspension</h4>
+        <div class="condrow"><span class="cnd"><b>Soil</b> 10.0 g fresh</span><span class="cnd"><b>Diluent</b> 90 mL sterile 0.85 % saline</span><span class="cnd"><b>Shake</b> 180–200 rpm, 30 min</span><span class="cnd"><b>Label</b> 10⁻¹</span></div>
+        <ol class="acts"><li>Weigh <b>10.0 g</b> fresh soil into <b>90 mL</b> sterile diluent.</li><li>Shake at <b>180–200 rpm</b> for <b>30 minutes</b>.</li><li>Label the suspension <b>10⁻¹</b>.</li><li>Peat only: <b>1 minute</b> of bath sonication after shaking.</li><li>Let coarse particles settle <b>1 minute</b> before drawing.</li></ol>
+        <span class="warn">The sonication step is a DECLARED deviation: record it.</span>
+        <p class="why"><span class="wl">Why</span>Peat is hydrophobic and holds cells on the fibre, so without the extra energy the count is low and not reproducible.</p>
+      </div>
+      <div class="howstep" id="s14">
+        <h4><span class="sn">14</span>Serial dilution</h4>
+        <div class="condrow"><span class="cnd"><b>Transfer</b> 1.0 mL into 9.0 mL</span><span class="cnd"><b>Series to</b> 10⁻⁶</span><span class="cnd"><b>Plated range</b> 10⁻² to 10⁻⁵</span><span class="cnd"><b>Plate within</b> 30 min of finishing</span></div>
+        <ol class="acts"><li>Transfer <b>1.0 mL</b> into <b>9.0 mL</b> sterile diluent.</li><li>Vortex <b>10 s</b> and continue through <b>10⁻⁶</b>.</li><li>Use a <b>fresh sterile tip</b> for every transfer.</li><li>Plate <b>10⁻²</b> to <b>10⁻⁵</b>, the range all four sheets name.</li><li>Plate within <b>30 minutes</b> of finishing the series.</li></ol>
+        <p class="why"><span class="wl">Why</span>Cells die and clump in a standing dilution series, and the loss is not even across the range.</p>
+      </div>
+      <div class="howstep" id="s15">
+        <h4><span class="sn">15</span>Spread onto the four media</h4>
+        <div class="condrow"><span class="cnd"><b>Volume</b> 100 µL on the surface</span><span class="cnd"><b>Replicates</b> three per dilution per medium</span><span class="cnd"><b>Primary total</b> 600 plates</span><span class="cnd"><b>Method</b> one spreader type, whole study</span></div>
+        <ol class="acts"><li>Pipette <b>100 µL</b> onto the agar surface.</li><li>Spread with beads <b>or</b> an L-spreader — <b>pick one</b> for the study.</li><li>Prepare <b>three plates</b> per dilution per medium.</li><li>Allow the inoculum to absorb before inverting.</li><li>Label every plate with medium, dilution, sample and pH.</li></ol>
+        <span class="warn">Spread, do NOT pour: molten agar kills slow growers.</span>
+        <span class="altbox">Beads and L-spreaders have different plating efficiencies. Decide before the plating week and write it in the batch record — not halfway through.</span>
+        <p class="why"><span class="wl">Why</span>Beads and L-spreaders have different plating efficiencies, so mixing them makes two halves of the study incomparable.</p>
+      </div>
+      <div class="howstep" id="s16">
+        <h4><span class="sn">16</span>Incubate and read</h4>
+        <div class="condrow"><span class="cnd"><b>Phosphate</b> 28 °C, daily to Day 7</span><span class="cnd"><b>Nitrogen</b> 30 °C, daily to Day 8</span><span class="cnd"><b>Zinc</b> 28 °C, Day 4 primary</span><span class="cnd"><b>Silicate recovery</b> 28 °C, up to 7 days</span></div>
+        <ol class="acts"><li>Incubate <b>inverted</b> and sealed.</li><li>Phosphate, zinc, R2A: <b>28 °C</b>. Jensen’s: <b>30 °C</b>.</li><li>Silicate plates: <b>28 °C in darkness</b>.</li><li>Record a reading at <b>every</b> scheduled day, not only the last.</li><li>Accept plates with <b>30–300</b> colonies; otherwise record TNTC or TFTC.</li></ol>
+        <span class="warn">Zinc: Day 4 is the primary record. Day 7 is recorded SEPARATELY.</span>
+        <p class="why"><span class="wl">Why</span>Acid plates dry out and drift towards neutral, so sealing and reading on schedule is part of the measurement.</p>
+      </div>
+      <div class="howstep" id="s17">
+        <h4><span class="sn">17</span>Read, record and pick</h4>
+        <div class="condrow"><span class="cnd"><b>Before picking</b> morphology + photograph</span><span class="cnd"><b>Phosphate, zinc</b> colonies WITH clear zones</span><span class="cnd"><b>Nitrogen, R2A</b> each distinct appearance</span><span class="cnd"><b>Code</b> sample · medium · number</span></div>
+        <ol class="acts"><li>Record size, form, elevation, margin, colour, opacity and texture.</li><li>Photograph the plate <b>before</b> picking.</li><li>Phosphate and zinc: pick colonies <b>with clear zones</b>.</li><li>Jensen’s and R2A: pick <b>each distinct appearance</b>.</li><li>Keep a few <b>non-clearing</b> colonies for soluble-P testing.</li><li>Code each pick <b>as you pick it</b>.</li></ol>
+        <span class="altbox">PSB-01 §7 also lets you keep a few distinct colonies WITHOUT clearing, for later soluble-phosphorus testing. Take them. They cost nothing now and they are your only hedge against a plate-based false negative.</span>
+        <p class="why"><span class="wl">Why</span>A tube coded an hour after picking is a tube coded wrong, and it cannot be traced back to its plate.</p>
+      </div>
+    </div>
+  </div>
+  <div class="part">
+    <div class="ph"><span class="num">WEEK 3–6</span><h3>Purify and preserve</h3><span class="when">Weeks 3–6</span></div>
+    <div class="body">
+      <div class="howstep" id="s18">
+        <h4><span class="sn">18</span>Purify to one morphology</h4>
+        <div class="condrow"><span class="cnd"><b>Medium</b> TSA or R2A</span><span class="cnd"><b>Rounds</b> three minimum</span><span class="cnd"><b>Confirm by</b> microscopy + Gram stain</span><span class="cnd"><b>Then</b> assign the permanent ID</span></div>
+        <ol class="acts"><li>Streak onto <b>TSA or R2A</b>; incubate <b>28 °C</b>, examine daily.</li><li>Re-streak from a <b>single colony</b>, at least <b>three rounds</b>.</li><li>Jensen&#x27;s plates: examine for <b>additional</b> colony types and purify each.</li><li>Examine microscopically and Gram stain.</li><li>Record the purity assessment and assign the <b>permanent ID</b>.</li></ol>
+        <span class="warn">Will not grow at pH 7? Purify on R2A at its own pH and declare it.</span>
+        <span class="altbox">An isolate picked from a pH 4.5 plate may not purify at pH 7. Purify that one on R2A at its own pH and record the deviation. Losing it is worse than deviating.</span>
+        <p class="why"><span class="wl">Why</span>Some acid-soil bacteria will not purify at neutral pH, and discarding them would quietly select against the very organisms you are looking for.</p>
+      </div>
+      <div class="howstep" id="s19">
+        <h4><span class="sn">19</span>Freeze the week it is pure</h4>
+        <div class="condrow"><span class="cnd"><b>Mix</b> 0.5 mL culture + 0.5 mL 40 % glycerol</span><span class="cnd"><b>Final</b> 20 % glycerol</span><span class="cnd"><b>Vials</b> two, in two locations</span><span class="cnd"><b>Working slope</b> 4 °C, subculture monthly</span></div>
+        <ol class="acts"><li>Grow to <b>late log</b> in a suitable broth.</li><li>Mix <b>0.5 mL</b> culture + <b>0.5 mL</b> sterile <b>40 %</b> glycerol.</li><li>Fill <b>two</b> cryovials; store in <b>two</b> locations at <b>−80 °C</b>.</li><li>Keep one working slope at <b>4 °C</b>, subculture <b>monthly</b>.</li><li>Return to the frozen stock every <b>6 months</b>.</li></ol>
+        <p class="why"><span class="wl">Why</span>Freezing the week an isolate is pure means a contamination or a lost plate later costs one week, not the whole run.</p>
+      </div>
+    </div>
+  </div>
+  <div class="part">
+    <div class="ph"><span class="num">WEEK 6–7</span><h3>pH profile</h3><span class="when">Weeks 6–7</span></div>
+    <div class="body">
+      <div class="howstep" id="s20">
+        <h4><span class="sn">20</span>pH profile, three points</h4>
+        <div class="condrow"><span class="cnd"><b>Broth</b> 1/10 tryptic soy broth</span><span class="cnd"><b>Buffered at</b> 50 mM, pH 4, 5 and 7</span><span class="cnd"><b>Inoculum</b> 20 µL at OD₆₀₀ ≈ 0.1</span><span class="cnd"><b>Positive</b> OD rise &gt; 0.1 over time zero</span></div>
+        <ol class="acts"><li>Prepare <b>1/10</b> tryptic soy broth and split into <b>three</b> lots.</li><li>Buffer at <b>50 mM</b>: citrate <b>pH 4</b>, acetate <b>pH 5</b>, MOPS <b>pH 7</b>.</li><li>Sterilise each lot separately and <b>re-check the pH cold</b>.</li><li>Load <b>180 µL</b> broth + <b>20 µL</b> washed cells at <b>OD₆₀₀ ≈ 0.1</b>.</li><li>Three wells per isolate per pH, plus an <b>uninoculated blank at every pH</b>.</li><li>Seal, <b>28 °C</b>, read OD₆₀₀ at <b>0, 24, 48, 72 h</b>.</li></ol>
+        <span class="warn">Subtract the blank SEPARATELY at each pH.</span>
+        <span class="warn">Use buffers, NOT a drop of acid.</span>
+        <span class="altbox">In Plan 2 this profile is a gate that decides how each isolate is screened. Here the isolates already came off acid plates, so it is descriptive: it tells you whether a candidate is a true acidophile or only acidotolerant. That is the sentence Novoklon will care about.</span>
+        <p class="why"><span class="wl">Why</span>An unbuffered broth drifts as the culture grows, so the result then describes the drift rather than the isolate.</p>
+      </div>
+    </div>
+  </div>
+  <div class="part">
+    <div class="ph"><span class="num">WEEK 8–14 · PART B</span><h3>§9 screening on both media</h3><span class="when">Weeks 8–14</span></div>
+    <div class="body">
+      <div class="howstep" id="s21">
+        <h4><span class="sn">21</span>The §9 inoculum</h4>
+        <div class="condrow"><span class="cnd"><b>Suspension</b> fresh, in sterile 0.85 % saline</span><span class="cnd"><b>Wash</b> TWICE, record conditions</span><span class="cnd"><b>Turbidity</b> about 0.5 McFarland</span><span class="cnd"><b>Spot</b> 5 µL centrally, three plates</span><span class="cnd"><b>Controls</b> diluent spot + viability plate</span></div>
+        <ol class="acts"><li>Make a fresh suspension from a <b>purified</b> culture in sterile <b>0.85 %</b> saline.</li><li>Wash <b>twice</b>: spin, discard supernatant, resuspend in fresh diluent.</li><li>Record the cell-harvesting conditions.</li><li>Adjust to about <b>0.5 McFarland</b>.</li><li>Spot <b>5 µL</b> centrally onto <b>three</b> plates.</li><li>Include a <b>sterile-diluent spot control</b> and a <b>general recovery viability plate</b>.</li></ol>
+        <span class="warn">Washing is NOT optional: carry-over clears a plate on its own.</span>
+        <p class="why"><span class="wl">Why</span>Phosphate or nitrogen carried over from the growth medium produces a result with no biological activity involved at all.</p>
+      </div>
+      <div class="howstep" id="s22">
+        <h4><span class="sn">22</span>Screen on both media</h4>
+        <div class="condrow"><span class="cnd"><b>Per isolate per function</b> altered × 3 + standard × 3</span><span class="cnd"><b>Required by</b> §9 of each sheet</span><span class="cnd"><b>Result</b> two numbers, always reported together</span></div>
+        <ol class="acts"><li>Screen each isolate on the <b>altered</b> medium at your soil pH.</li><li>Screen the <b>same</b> isolate on the <b>standard</b> medium as written.</li><li>Three plates on each: <b>six</b> plates per isolate per function.</li><li>Report the <b>two</b> numbers side by side, always.</li></ol>
+        <span class="warn">Never report an altered-medium index on its own.</span>
+        <span class="altbox">§9 already says it: &quot;screen purified isolates in parallel under the standard conditions and the study-assigned medium pH&quot;. In Plan 5 that sentence is the backbone, because it is what makes the altered media defensible.</span>
+        <p class="why"><span class="wl">Why</span>No published benchmark exists for these altered media, so the paired standard number is the only thing that makes your result comparable to anyone else’s.</p>
+      </div>
+      <div class="howstep" id="s23">
+        <h4><span class="sn">23</span>Measure and calculate SI</h4>
+        <div class="condrow"><span class="cnd"><b>Formula</b> SI = total zone ÷ colony</span><span class="cnd"><b>No halo</b> scores 1.0</span><span class="cnd"><b>Irregular zones</b> two perpendicular reads, averaged</span><span class="cnd"><b>Photograph</b> with a scale in frame</span></div>
+        <ol class="acts"><li>Measure the <b>colony</b> diameter.</li><li>Measure the <b>total</b> diameter: colony <b>plus</b> clear zone.</li><li>Irregular zone: take <b>two perpendicular</b> reads and average.</li><li>Calculate <b>SI = total zone ÷ colony</b>.</li><li>Photograph <b>with a scale</b> in frame.</li></ol>
+        <span class="warn">No halo = <b>1.0</b>, not 2.0 and not 0.</span>
+        <span class="warn">Cannot measure reliably? Leave it UNREPORTED. Do not estimate.</span>
+        <span class="altbox">The other formula in circulation runs exactly 1.0 higher, and your numbers will not match Novoklon’s. Leave the index unreported where the growth or the zone edge cannot be measured reliably — do not estimate.</span>
+        <p class="why"><span class="wl">Why</span>The other formula in circulation runs exactly 1.0 higher, so your table would not match Novoklon’s on any isolate.</p>
+      </div>
+      <div class="howstep" id="s24">
+        <h4><span class="sn">24</span>Nitrogen: two passages</h4>
+        <div class="condrow"><span class="cnd"><b>Passages</b> two successive, on fresh medium</span><span class="cnd"><b>Record</b> growth at EACH passage</span><span class="cnd"><b>Both versions</b> standard and carbonate-free</span><span class="cnd"><b>Limitation</b> a plate cannot confirm fixation</span></div>
+        <ol class="acts"><li>Record growth relative to the inoculation spot at <b>Day 8</b>.</li><li>Transfer a separated colony to <b>fresh</b> Jensen’s.</li><li>Repeat for <b>two successive passages</b>.</li><li>Record growth at <b>each</b> passage, on <b>both</b> versions.</li><li>Retain only isolates with <b>reproducible</b> growth.</li></ol>
+        <span class="warn">First-passage growth alone proves NOTHING.</span>
+        <span class="warn">A plate screen cannot confirm fixation: name it as a limitation.</span>
+        <span class="altbox">A plate screen is presumptive only. Confirming nitrogen fixation needs acetylene reduction or a nifH assay, which is outside this project — name it as a limitation rather than letting a reader assume more than you measured.</span>
+        <p class="why"><span class="wl">Why</span>Nitrogen carried in the inoculum produces first-passage growth in organisms that fix nothing, and on a sucrose-rich acid plate that is even more likely.</p>
+      </div>
+      <div class="howstep" id="s25">
+        <h4><span class="sn">25</span>Confirm zinc in liquid</h4>
+        <div class="condrow"><span class="cnd"><b>Trigger</b> every plate positive</span><span class="cnd"><b>Measure</b> dissolved zinc</span><span class="cnd"><b>Against</b> a pH-MATCHED uninoculated blank</span><span class="cnd"><b>Reportable?</b> plate halo alone: NO</span></div>
+        <ol class="acts"><li>Take every <b>plate positive</b> forward to a liquid assay.</li><li>Measure <b>dissolved zinc</b> in the culture supernatant.</li><li>Compare against a <b>pH-matched uninoculated blank</b>.</li><li>Report the plate reading and the liquid result <b>together</b>.</li></ol>
+        <span class="warn">A plate halo alone is NOT a reportable zinc result in this plan.</span>
+        <p class="why"><span class="wl">Why</span>Zinc phosphate is less acid-soluble than zinc oxide but it is not insoluble, so some of any halo may still be chemistry.</p>
+      </div>
+    </div>
+  </div>
+  <div class="part">
+    <div class="ph"><span class="num">WEEK 14–18</span><h3>Records and handover</h3><span class="when">Weeks 14–18</span></div>
+    <div class="body">
+      <div class="howstep" id="s26">
+        <h4><span class="sn">26</span>Declare, in plain words</h4>
+        <div class="condrow"><span class="cnd"><b>Declared</b> 3 recipe changes + acid pH</span><span class="cnd"><b>Unchanged</b> architecture, §6, §8, §9, SI</span><span class="cnd"><b>Silicate medium</b> nothing to declare</span><span class="cnd"><b>Variant record</b> no optional fields</span></div>
+        <ol class="acts"><li>State the <b>three</b> recipe changes and the reason for each.</li><li>State the acid isolation pH under the <b>§7 variant clause</b>.</li><li>State plainly what is <b>unchanged</b>: architecture, §6, §8, §9, SI.</li><li>State that the <b>silicate medium</b> needs no declaration.</li><li>Complete the variant record: <b>every</b> field.</li></ol>
+        <span class="warn">No optional fields in the variant record. That is the condition on which a variant is permitted at all.</span>
+        <span class="altbox">Saying what is unchanged is the strongest sentence in the report. A reader who sees that the architecture, §6, §8, §9, the measurements, the controls and the SI formula are all followed exactly will read three declared recipe changes as care, not as corner-cutting.</span>
+        <p class="why"><span class="wl">Why</span>Saying what is unchanged is the strongest sentence in the report: it reads three declared changes as care rather than corner-cutting.</p>
+      </div>
+      <div class="howstep" id="s27">
+        <h4><span class="sn">27</span>Records and handover</h4>
+        <div class="condrow"><span class="cnd"><b>Ship</b> two slopes struck FROM the frozen master</span><span class="cnd"><b>Never from</b> a subcultured working slope</span><span class="cnd"><b>Manifest</b> code, soil, medium, pH, every result + method code</span><span class="cnd"><b>Ask for</b> written confirmation of growth on arrival</span></div>
+        <ol class="acts"><li>Compile one table: isolate code, pH group, one column per function.</li><li>Rank by <b>number of functions</b> and the strength of each index.</li><li>Strike <b>two slopes FROM the frozen master</b>.</li><li>Record the <b>cryovial ID</b> against the screening record.</li><li>Send a manifest with <b>every</b> result and its <b>method code and revision</b>.</li><li>Ask for <b>written confirmation</b> that each slope grew on arrival.</li></ol>
+        <span class="warn">Never ship from a subcultured working slope.</span>
+        <p class="why"><span class="wl">Why</span>The isolate you screened and the isolate you ship must be the same organism, and only the cryovial ID proves it.</p>
+      </div>
+    </div>
+  </div>
+  <div class="part">
+    <div class="ph"><span class="num">FINISH</span><h3>Summary</h3><span class="when">—</span></div>
+    <div class="body">
+      <div class="howstep" id="s28">
+        <h4><span class="sn">28</span>Summary</h4>
+        <ol class="acts"><li>Qualify the altered media on <b>blank plates</b> in week 1.</li><li>Decide your spreading method and keep it.</li><li>Check incubator capacity at <b>28 °C</b> and <b>30 °C</b>.</li><li>Ask Novoklon for a <b>positive reference isolate</b>.</li></ol>
+        <p class="why"><span class="wl">Why</span>This briefing does not replace the four NOVOLAB method sheets; it is how you arrive at the bench already knowing the shape of the run.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PROCEDURE ============================ -->
+<section id="proc">
+  <h2>Step-by-step procedure</h2>
+  <p class="lede">Scale: 10 soil samples (5 peat, 5 paddy). Plate pH is <span class="k">4.5</span> for peat and <span class="k">5.5</span> for paddy throughout, except the zinc medium, which is <span class="k">5.5</span> for both. Section references are to the NOVOLAB method sheets.</p>
+
+  <div class="part">
+    <div class="ph"><span class="num">PART 0</span><h3>Before anything is poured</h3><span class="when">Week 0</span></div>
+    <div class="body">
+      <ol class="steps">
+        <li>Read all four method sheets end to end. This protocol follows them; it does not replace them.</li>
+        <li>Decide the spreading method — <b>sterile glass beads</b> or an <b>L-spreader</b> — and record the decision. Use the same method for every plate in the study.
+          <span class="warn">Beads and L-spreaders have different plating efficiencies. Changing method halfway makes the two halves of the study incomparable.</span></li>
+        <li>Confirm incubator capacity at <span class="k">28 °C</span> and <span class="k">30 °C</span>. Peak demand is about 600 plates in one week.</li>
+        <li>Confirm two <span class="k">−80 °C</span> freezers in two different locations.</li>
+        <li>Write to Novoklon and ask for a <b>characterised positive isolate</b> for the phosphate and zinc assays, and for any acceptance range they apply to the solubilization index.
+          <span class="warn">This is the weakest point in Plan 5. Three of the four media have no validation history and no published index benchmark, so without a reference strain a weak result cannot be told from a failed medium.</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="part">
+    <div class="ph"><span class="num">PART A</span><h3>Media preparation and qualification</h3><span class="when">Week 1</span></div>
+    <div class="body">
+      <ol class="steps">
+        <li>Prepare each medium to the recipe in the <b>Reagents &amp; solutions</b> tab. Make to <span class="k">1,000 mL</span>, dissolve the agar with heat, then autoclave at <span class="k">121 °C</span> for <span class="k">15 min</span> at temperature.</li>
+        <li>Cool to <span class="k">50 °C</span> in a water bath. <b>Only then</b> adjust to the plate pH with sterile <span class="k">1 M HCl</span> or <span class="k">1 M NaOH</span>.
+          <span class="warn">Never autoclave a medium that has already been acidified: low pH hydrolyses the agar and the plate will not set.</span></li>
+        <li>Pour <span class="k">20 mL</span> per 90 mm dish — about <b>50 plates per litre</b>. Swirl the flask every few plates.
+          <span class="warn">Aluminium phosphate, zinc phosphate and magnesium trisilicate all settle. Without swirling, the first plates and the last plates of a batch are different media.</span></li>
+        <li>Label every plate with medium, batch number, pH and date. Dry lids-ajar in the cabinet for 15–20 min.</li>
+        <li>Measure the pH of each batch on a <b>set, sacrificial plate</b> with a flat-surface electrode, not on molten agar. Accept within <span class="k">0.2 units</span> of target; otherwise discard the batch and repour.
+          <span class="note">pH falls about 0.2–0.3 units between the molten medium and the set plate, so a batch adjusted to target while molten will set low.</span></li>
+        <li>Incubate two plates per batch uninoculated at the batch's own temperature as a <b>sterility control</b>.</li>
+        <li><b>Qualify every altered medium.</b> Hold uninoculated plates of Pikovskaya + AlPO₄, carbonate-free Jensen's and zinc + Zn₃(PO₄)₂ to the read day of that medium. Record whether the mineral background stays opaque and whether the plate pH has drifted.
+          <span class="altbox">This step is not in the sheets. It is the Plan 5 go/no-go. If a blank clears or drifts, that medium is not readable at acid pH: run it at the as-prepared pH instead and state why in the report. Find this out in week 1, not from the data in week 10.</span></li>
+        <li>Store poured plates inverted at <span class="k">4 °C</span>, used within <span class="k">14 days</span>.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="part">
+    <div class="ph"><span class="num">PART B</span><h3>Sampling, suspension and primary isolation</h3><span class="when">Week 2 · §6 and §7</span></div>
+    <div class="body">
+      <ol class="steps">
+        <li>Register each sample on arrival: code, source, soil type, condition on arrival, date received. Hold at <span class="k">4 °C</span>; never freeze; process within <span class="k">48 h</span>. Record any longer hold as a deviation.</li>
+        <li>Keep peat and paddy physically separate from the moment of receipt.</li>
+        <li><b>Soil pH.</b> Air-dry about 20 g, sieve to <span class="k">2 mm</span>. Mix <span class="k">10 g</span> soil with <span class="k">25 mL</span> distilled water (1 : 2.5), stir intermittently 30 min, stand 30 min, read the supernatant. Measure every sample, but plate each <b>soil type</b> at one pH value.</li>
+        <li><b>Moisture.</b> Dry <span class="k">10 g</span> field-moist soil at <span class="k">105 °C</span> for <span class="k">24 h</span> and reweigh. Report counts per gram dry weight.</li>
+        <li><b>Suspension (§6).</b> Weigh <span class="k">10.0 g</span> fresh soil into <span class="k">90 mL</span> sterile 0.85 % saline. Shake at <span class="k">180–200 rpm</span> for <span class="k">30 min</span>. Label <span class="k">10⁻¹</span>.</li>
+        <li><b>Peat only:</b> follow the shaking with <span class="k">1 min</span> of bath sonication, then let coarse particles settle 1 min before drawing.
+          <span class="altbox">Peat is hydrophobic and holds cells on the fibre. The sonication is a declared deviation from §6 — record it in the batch record.</span></li>
+        <li><b>Serial dilution (§6).</b> Transfer <span class="k">1.0 mL</span> into <span class="k">9.0 mL</span> sterile diluent, vortex 10 s, continue through <span class="k">10⁻⁶</span>. Fresh sterile tip for every transfer.</li>
+        <li>Plate <span class="k">10⁻²</span> to <span class="k">10⁻⁵</span> — the initial range named on all four sheets — within <span class="k">30 min</span> of finishing the series. Adjust the range by colony density after the first sample.</li>
+        <li><b>Spread (§7).</b> Pipette <span class="k">100 µL</span> onto the agar surface and spread. <b>Three plates</b> per dilution per medium. Let the inoculum absorb before inverting.
+          <span class="warn">Spread; do not pour. Molten agar at 45–50 °C kills the slow growers this study exists to recover.</span></li>
+        <li><b>Plate count:</b> 4 dilutions × 3 plates × 10 samples = <span class="k">120</span> plates per medium, and <span class="k">240</span> for Jensen's because it is poured in two versions. <b>600 primary plates.</b></li>
+        <li><b>Incubate.</b> Phosphate, zinc and R2A at <span class="k">28 °C</span>; Jensen's at <span class="k">30 °C</span>; silicate work in <b>darkness</b>. Inverted and sealed.</li>
+        <li><b>Read on the schedule for each medium:</b>
+          <ul>
+            <li>Phosphate — daily, endpoint <b>Day 7</b>, record clear zones.</li>
+            <li>Nitrogen — daily, endpoint <b>Day 8</b>, note time of first growth.</li>
+            <li>Zinc — <b>Day 4 is the primary record</b>; Day 7 is recorded separately and never merged with Day 4.</li>
+            <li>R2A recovery — daily, up to <b>7 days</b>.</li>
+          </ul>
+          <span class="note">Accept plates with 30–300 colonies; otherwise record TNTC or TFTC rather than a number.</span></li>
+        <li>Before picking anything, record size, form, elevation, margin, colour, opacity and texture of every distinct colony type, and <b>photograph the plate</b>. §7 requires both.</li>
+        <li><b>Pick.</b> Phosphate and zinc: colonies with clear zones. Jensen's and R2A: each distinct appearance, picked broadly. Keep a few <b>non-clearing</b> distinct colonies from the phosphate plates for later soluble-phosphorus testing, as PSB-01 §7 allows.</li>
+        <li>Code each pick at the moment of picking: <span class="k">PT03-PIK-04</span> — sample · medium · number. Target about <b>65 isolates</b> carried forward.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="part">
+    <div class="ph"><span class="num">PART C</span><h3>Purification and preservation</h3><span class="when">Weeks 3–6 · §8</span></div>
+    <div class="body">
+      <ol class="steps">
+        <li>Streak each pick onto <b>TSA or R2A</b>; incubate at <span class="k">28 °C</span> and examine daily.</li>
+        <li>Re-streak from a <b>single colony</b>, at least <b>three successive rounds</b>, until the culture shows one consistent morphology.</li>
+        <li><b>Jensen's plates only:</b> NFB-01 §8 adds a step — examine the plate for <b>additional colony types</b> and purify each candidate independently.
+          <span class="warn">Easy to skip, and skipping it quietly costs isolates.</span></li>
+        <li>If an isolate from a pH 4.5 plate will not grow at neutral pH, purify it on R2A at its own pH and record the deviation.
+          <span class="note">Discarding it would select against exactly the acid-adapted organisms the study is looking for.</span></li>
+        <li>Examine microscopically and Gram stain. Record the purity assessment and assign the permanent isolate ID.</li>
+        <li><b>Preserve the week an isolate is pure.</b> Grow to late log, mix <span class="k">0.5 mL</span> culture with <span class="k">0.5 mL</span> sterile <span class="k">40 %</span> glycerol (<b>20 % final</b>), fill <b>two</b> cryovials, store in <b>two separate −80 °C freezers</b>.</li>
+        <li>Keep one working slope at <span class="k">4 °C</span>, subcultured monthly, and return to the frozen stock every 6 months.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="part">
+    <div class="ph"><span class="num">PART D</span><h3>pH growth profile</h3><span class="when">Weeks 6–7 · descriptive</span></div>
+    <div class="body">
+      <ol class="steps">
+        <li>Prepare <span class="k">1/10</span> tryptic soy broth and split into three lots. Buffer each at <span class="k">50 mM</span>: citrate <b>pH 4</b>, acetate <b>pH 5</b>, MOPS <b>pH 7</b>. Sterilise separately and re-check the pH when cold.</li>
+        <li>Wash each isolate twice and standardise to <span class="k">OD₆₀₀ ≈ 0.1</span>.</li>
+        <li>Load a 96-well plate: <span class="k">180 µL</span> buffered broth + <span class="k">20 µL</span> cells. <b>Three wells</b> per isolate per pH, plus an <b>uninoculated blank at every pH</b>.</li>
+        <li>Seal, incubate at <span class="k">28 °C</span>, read OD₆₀₀ at <span class="k">0, 24, 48 and 72 h</span>.</li>
+        <li>Subtract the blank <b>separately at each pH</b> — the three buffers differ in absorbance. Score positive at a rise of more than <span class="k">0.1</span> over time zero.
+          <span class="warn">Use buffers, never a drop of acid. An unbuffered broth drifts as the culture grows, and the result then describes the drift, not the isolate.</span>
+          <span class="note">In Plan 5 this profile is descriptive, not a gate: the isolates already came off acid plates. Its job is to say whether a candidate is a true acidophile or only acidotolerant.</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="part">
+    <div class="ph"><span class="num">PART E</span><h3>Repeat screening, on both media</h3><span class="when">Weeks 8–14 · §9</span></div>
+    <div class="body">
+      <ol class="steps">
+        <li><b>Inoculum (§9, identical on all four sheets).</b> Make a fresh suspension from a purified culture in sterile 0.85 % saline. <b>Wash twice</b>: spin, discard the supernatant, resuspend in fresh diluent. Record the cell-harvesting conditions. Adjust to about <span class="k">0.5 McFarland</span>.
+          <span class="warn">Washing is not optional. Phosphate or nitrogen carried over from the growth medium will clear a plate with no biological activity involved.</span></li>
+        <li>Spot <span class="k">5 µL</span> centrally onto <b>three plates</b> of the altered medium <b>and three plates</b> of the standard medium — six plates per isolate per function.
+          <span class="note">§9 already requires a variant to be screened "in parallel under the standard conditions and the study-assigned medium pH". In Plan 5 that sentence is the backbone: it is what makes the altered media defensible.</span></li>
+        <li>Include a <b>sterile-diluent spot control</b> on each medium and a <b>general recovery viability plate</b> for each isolate.</li>
+        <li>Incubate at each medium's temperature and read on its schedule, as in Part B step 12.</li>
+        <li><b>Measure.</b> Colony diameter, then total diameter across colony plus clear zone. For an irregular zone take two perpendicular reads and average. Photograph with a scale in frame.</li>
+        <li><b>Calculate</b> <span class="k">SI = total zone diameter ÷ colony diameter</span>. The zone <b>includes</b> the colony, so <b>no halo scores 1.0</b> — not 2.0 and not 0.
+          <span class="warn">The other formula in circulation runs exactly 1.0 higher. Where growth or the zone edge cannot be measured reliably, leave the index unreported; do not estimate.</span></li>
+        <li>Report the altered-medium and standard-medium results <b>side by side, always</b>. Classify each isolate as acidophile (active at soil pH, little at pH 7), acidotolerant (active at both) or neutrophile (active only at pH 7).
+          <span class="warn">Never report an altered-medium index on its own. No published benchmark exists for these media; the paired standard number is the only thing that makes the result comparable.</span></li>
+        <li><b>Jensen's (NFB-01 §9 step 11).</b> Record growth relative to the inoculation spot at Day 8, transfer a separated colony to <b>fresh</b> nitrogen-free medium, and repeat for <b>two successive passages</b>. Record growth at each passage, on <b>both</b> versions. Retain only isolates with reproducible growth.
+          <span class="warn">First-passage growth alone proves nothing — carried-over nitrogen grows organisms that fix none. On the sucrose-rich carbonate-free plate this is more likely, not less. A plate screen cannot confirm fixation; name that as a limitation.</span></li>
+        <li><b>Zinc.</b> Carry every plate positive forward to a <b>liquid assay</b>: measure dissolved zinc in the culture supernatant against a <b>pH-matched uninoculated blank</b>. Report the plate reading and the liquid result together.
+          <span class="altbox">Mandatory in Plan 5. Zinc phosphate is less acid-soluble than zinc oxide but it is not insoluble, so part of any halo may still be chemistry. A plate halo alone is not a reportable zinc result.</span></li>
+        <li><b>Silicate.</b> Screen on silicate agar at its <b>as-prepared pH</b>, 28 °C, in darkness, 7 days.
+          <span class="warn">Never acidify the silicate agar: magnesium trisilicate weathers at low pH and produces a diffuse halo with no organism involved. Weak growth on silicate agar is inconclusive, not negative — that is what the viability plate is for.</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="part">
+    <div class="ph"><span class="num">PART F</span><h3>Records, declaration and handover</h3><span class="when">Weeks 14–18 · §12 to §14</span></div>
+    <div class="body">
+      <ol class="steps">
+        <li>Compile one table: isolate code, soil type, pH group, and one column per function. Rank by number of functions and the strength of each index.</li>
+        <li><b>Complete the research-variant record. No field is optional:</b> objective; method code and revision; method stage; target and measured medium pH; assigned and observed incubation temperature; elapsed time; the result of every control.</li>
+        <li><b>Declare, in plain words:</b> the three recipe substitutions and the reason for each, and the acid isolation pH under each sheet's own §7 research-variant clause.</li>
+        <li><b>State what is unchanged, just as plainly:</b> the architecture (direct isolation onto the screening medium), §6 dilution, §8 purification, §9 screening, the measurements, the controls and the SI formula. Note that the silicate medium has nothing to declare.
+          <span class="note">This is the strongest sentence in the report. A reader who sees that everything procedural was followed exactly will read three declared recipe changes as care, not as corner-cutting.</span></li>
+        <li>Strike <b>two slopes from the frozen master</b>, never from a subcultured working slope. Record the cryovial ID against the screening record.</li>
+        <li>Send a manifest with every result and its method code and revision. Ask for <b>written confirmation</b> that each slope grew on arrival.
+          <span class="note">So a culture that died in transit is never confused with one that never grew.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ MATERIALS ============================ -->
+<section id="mat" hidden>
+  <h2>Materials and apparatus</h2>
+  <p class="lede">Quantities are for the full Plan 5 run: 10 samples, 600 primary plates, about 1,570 plates and 46 L of medium in total.</p>
+
+  <h3>Equipment</h3>
+  <table>
+    <caption>Instruments and fixed equipment</caption>
+    <thead><tr><th>Item</th><th class="n">Qty</th><th>Specification / use</th></tr></thead>
+    <tbody>
+      <tr><td>Autoclave</td><td class="n">1</td><td>121 °C, 15 min at temperature; capacity for 4 × 1 L bottles per cycle</td></tr>
+      <tr><td>Incubator, 28 °C</td><td class="n">1–2</td><td>Phosphate, zinc, R2A, silicate. Peak load ≈ 450 plates</td></tr>
+      <tr><td>Incubator, 30 °C</td><td class="n">1</td><td>Jensen's, both versions. Peak load ≈ 240 plates</td></tr>
+      <tr><td>Dark incubator or opaque enclosure</td><td class="n">1</td><td>Silicate plates, 28 °C in darkness</td></tr>
+      <tr><td>Biosafety cabinet or laminar flow bench</td><td class="n">1</td><td>Class II preferred; all plating and picking</td></tr>
+      <tr><td>Fume hood</td><td class="n">1</td><td><b>Required</b> for weighing AlPO₄, FePO₄ and Zn₃(PO₄)₂ powders</td></tr>
+      <tr><td>Orbital shaker</td><td class="n">1</td><td>180–200 rpm, holds 250 mL flasks or bottles</td></tr>
+      <tr><td>Ultrasonic bath</td><td class="n">1</td><td>Peat suspensions, 1 min</td></tr>
+      <tr><td>pH meter with flat-surface electrode</td><td class="n">1</td><td><b>Flat electrode essential</b> — pH is read on set plates</td></tr>
+      <tr><td>pH meter with standard probe</td><td class="n">1</td><td>Soil slurries, broths, buffers</td></tr>
+      <tr><td>Analytical balance, 0.001 g</td><td class="n">1</td><td>Trace salts, mineral substrates</td></tr>
+      <tr><td>Top-pan balance, 0.01 g</td><td class="n">1</td><td>Soil, agar, bulk salts</td></tr>
+      <tr><td>Hotplate stirrer + stir bars</td><td class="n">2</td><td>Dissolving agar; keeping mineral suspensions even while pouring</td></tr>
+      <tr><td>Water bath, 50 °C</td><td class="n">1</td><td>Holding molten medium before acidification and pouring</td></tr>
+      <tr><td>Drying oven, 105 °C</td><td class="n">1</td><td>Soil moisture, 24 h</td></tr>
+      <tr><td>Refrigerator, 4 °C</td><td class="n">1</td><td>Soil samples, poured plates, working slopes</td></tr>
+      <tr><td>Freezer, −80 °C</td><td class="n">2</td><td><b>Two separate locations</b> for duplicate cryovials</td></tr>
+      <tr><td>Benchtop centrifuge, refrigerated</td><td class="n">1</td><td>≈ 5,000 × g, 5 min; washing inocula</td></tr>
+      <tr><td>Microplate reader, OD₆₀₀</td><td class="n">1</td><td>pH growth profile</td></tr>
+      <tr><td>Spectrophotometer</td><td class="n">1</td><td>Turbidity; colourimetric zinc assay</td></tr>
+      <tr><td>AAS or ICP-OES <span class="tag">access</span></td><td class="n">1</td><td>Dissolved zinc confirmation, if a colourimetric method is not used</td></tr>
+      <tr><td>Compound microscope</td><td class="n">1</td><td>Purity checks, Gram stains</td></tr>
+      <tr><td>Vortex mixer</td><td class="n">2</td><td>Dilution series</td></tr>
+      <tr><td>Digital camera or phone on a stand</td><td class="n">1</td><td>Plate photographs with a scale in frame</td></tr>
+      <tr><td>Digital calliper, 0.1 mm</td><td class="n">2</td><td>Colony and zone diameters</td></tr>
+      <tr><td>Colony counter with illuminated base</td><td class="n">1</td><td>Zone edges on opaque mineral plates</td></tr>
+      <tr><td>Soil sieve, 2 mm</td><td class="n">1</td><td>Air-dried soil for pH</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Consumables</h3>
+  <table>
+    <caption>Plasticware, glassware and sundries</caption>
+    <thead><tr><th>Item</th><th class="n">Quantity</th><th>Note</th></tr></thead>
+    <tbody>
+      <tr><td>Petri dishes, 90 mm, sterile</td><td class="n">1,900</td><td>≈ 1,570 needed; order with 20 % margin</td></tr>
+      <tr><td>Dilution bottles / tubes, 9 mL blanks</td><td class="n">400</td><td>6 per sample per round, with repeats</td></tr>
+      <tr><td>Conical flasks, 250 mL</td><td class="n">20</td><td>Soil suspensions</td></tr>
+      <tr><td>Schott bottles, 1 L</td><td class="n">12</td><td>Media batches</td></tr>
+      <tr><td>Schott bottles, 250 / 500 mL</td><td class="n">10</td><td>Buffers, saline, glycerol</td></tr>
+      <tr><td>Measuring cylinders, 100 / 500 / 1,000 mL</td><td class="n">2 each</td><td></td></tr>
+      <tr><td>Beakers, assorted</td><td class="n">10</td><td>Including low-form for soil slurries</td></tr>
+      <tr><td>Micropipettes, P20 / P200 / P1000</td><td class="n">2 sets</td><td></td></tr>
+      <tr><td>Sterile filter tips, 20 / 200 / 1000 µL</td><td class="n">3,000 each</td><td>Fresh tip for every dilution transfer</td></tr>
+      <tr><td>Serological pipettes, 10 mL + pipettor</td><td class="n">500</td><td></td></tr>
+      <tr><td>Glass spreader or sterile beads, 4 mm</td><td class="n">1 set</td><td><b>One method only</b> for the whole study</td></tr>
+      <tr><td>Inoculating loops and needles, sterile</td><td class="n">2,000</td><td>Picking and purification streaks</td></tr>
+      <tr><td>Cryovials, 2 mL</td><td class="n">200</td><td>Two per isolate, ≈ 65 isolates</td></tr>
+      <tr><td>Cryo boxes and racks</td><td class="n">4</td><td>Two per freezer</td></tr>
+      <tr><td>Microcentrifuge tubes, 1.5 mL</td><td class="n">500</td><td>Inoculum washes</td></tr>
+      <tr><td>Centrifuge tubes, 15 mL</td><td class="n">200</td><td></td></tr>
+      <tr><td>96-well microplates, flat bottom, sterile</td><td class="n">20</td><td>pH profile; plus sealing film</td></tr>
+      <tr><td>Agar slopes / screw-cap tubes</td><td class="n">200</td><td>Working slopes and handover slopes</td></tr>
+      <tr><td>Parafilm or plate sealing tape</td><td class="n">10 rolls</td><td>Acid plates dry and drift if unsealed</td></tr>
+      <tr><td>Nitrile gloves, lab coats, safety goggles</td><td class="n">—</td><td>Goggles mandatory for HCl and NaOH work</td></tr>
+      <tr><td>N95 or equivalent dust mask</td><td class="n">1 box</td><td>Mineral powder weighing, in addition to the hood</td></tr>
+      <tr><td>Autoclave bags, biohazard</td><td class="n">200</td><td>All cultures autoclaved before disposal</td></tr>
+      <tr><td>Chemical waste container, zinc</td><td class="n">1</td><td>Zinc plate waste is chemical waste, not sink waste</td></tr>
+      <tr><td>Labels, permanent markers, batch record books</td><td class="n">—</td><td></td></tr>
+      <tr><td>McFarland 0.5 standard</td><td class="n">1</td><td>Or prepared in-house</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============================ REAGENTS ============================ -->
+<section id="rea" hidden>
+  <h2>Reagents, media and solutions</h2>
+  <p class="lede">Three recipes depart from the NOVOLAB sheets, marked <span class="tag alt">ALTERED</span>. The silicate medium and all solutions are as written.</p>
+
+  <h3>Chemicals to have in stock</h3>
+  <table>
+    <caption>Chemical inventory · <span class="tag buy">NEW</span> marks items Plan 5 adds beyond the standard recipes</caption>
+    <thead><tr><th>Chemical</th><th class="n">Amount</th><th>Used in</th><th>Hazard note</th></tr></thead>
+    <tbody>
+      <tr><td><b>Aluminium phosphate, AlPO₄</b> <span class="tag buy">NEW</span></td><td class="n">100 g</td><td>Pikovskaya, altered</td><td>Fine dust — weigh in a fume hood</td></tr>
+      <tr><td><b>Iron(III) phosphate, FePO₄</b> <span class="tag buy">NEW</span> <span class="tag">optional</span></td><td class="n">100 g</td><td>Optional second phosphate substrate</td><td>Fine dust — weigh in a fume hood</td></tr>
+      <tr><td><b>Zinc phosphate, Zn₃(PO₄)₂</b> <span class="tag buy">NEW</span></td><td class="n">100 g</td><td>Zinc agar, altered</td><td>Harmful to aquatic life; chemical waste stream</td></tr>
+      <tr><td><b>MES free acid</b> <span class="tag buy">NEW</span></td><td class="n">100 g</td><td>Carbonate-free Jensen's buffer</td><td>—</td></tr>
+      <tr><td><b>R2A agar, dehydrated</b> <span class="tag buy">NEW</span></td><td class="n">500 g</td><td>Primary recovery and purification</td><td>—</td></tr>
+      <tr><td>Bacteriological agar</td><td class="n">1 kg</td><td>All poured media</td><td>—</td></tr>
+      <tr><td>Dextrose (glucose)</td><td class="n">500 g</td><td>Pikovskaya, zinc agar</td><td>—</td></tr>
+      <tr><td>Sucrose</td><td class="n">500 g</td><td>Jensen's, both versions</td><td>—</td></tr>
+      <tr><td>Yeast extract</td><td class="n">100 g</td><td>Pikovskaya</td><td>—</td></tr>
+      <tr><td>Tryptic soy agar / broth</td><td class="n">500 g each</td><td>Purification; pH profile broth</td><td>—</td></tr>
+      <tr><td>Ammonium sulphate</td><td class="n">250 g</td><td>Pikovskaya, zinc agar</td><td>—</td></tr>
+      <tr><td>Potassium chloride</td><td class="n">250 g</td><td>Pikovskaya, zinc agar</td><td>—</td></tr>
+      <tr><td>Dipotassium hydrogen phosphate, K₂HPO₄</td><td class="n">250 g</td><td>Zinc agar, Jensen's</td><td>—</td></tr>
+      <tr><td>Magnesium sulphate heptahydrate</td><td class="n">250 g</td><td>Pikovskaya, zinc agar, Jensen's</td><td>—</td></tr>
+      <tr><td>Sodium chloride</td><td class="n">1 kg</td><td>0.85 % saline diluent; Jensen's</td><td>—</td></tr>
+      <tr><td>Manganese sulphate</td><td class="n">25 g</td><td>Pikovskaya trace stock</td><td>—</td></tr>
+      <tr><td>Iron(II) sulphate heptahydrate</td><td class="n">100 g</td><td>Pikovskaya trace stock; Jensen's</td><td>Oxidises — make the stock fresh each batch</td></tr>
+      <tr><td>Sodium molybdate</td><td class="n">25 g</td><td>Jensen's</td><td>—</td></tr>
+      <tr><td>Calcium carbonate</td><td class="n">250 g</td><td>Jensen's, <b>standard version only</b></td><td>—</td></tr>
+      <tr><td>Tricalcium phosphate, Ca₃(PO₄)₂</td><td class="n">250 g</td><td><b>Standard</b> Pikovskaya, for the paired §9 screen</td><td>—</td></tr>
+      <tr><td>Zinc oxide, ZnO</td><td class="n">100 g</td><td><b>Standard</b> zinc agar, for the paired §9 screen</td><td>—</td></tr>
+      <tr><td>Magnesium trisilicate</td><td class="n">250 g</td><td>Silicate agar, as written</td><td>—</td></tr>
+      <tr><td>Glycerol</td><td class="n">1 L</td><td>Cryopreservation</td><td>—</td></tr>
+      <tr><td>Hydrochloric acid, 1 M</td><td class="n">1 L</td><td>pH adjustment</td><td>Corrosive — goggles; <b>acid into water</b></td></tr>
+      <tr><td>Sodium hydroxide, 1 M</td><td class="n">1 L</td><td>pH adjustment</td><td>Corrosive — goggles</td></tr>
+      <tr><td>Citric acid / sodium citrate</td><td class="n">250 g each</td><td>pH 4 buffer</td><td>—</td></tr>
+      <tr><td>Acetic acid / sodium acetate</td><td class="n">250 g each</td><td>pH 5 buffer</td><td>—</td></tr>
+      <tr><td>MOPS</td><td class="n">100 g</td><td>pH 7 buffer</td><td>—</td></tr>
+      <tr><td>pH calibration buffers 4.0, 7.0, 10.0</td><td class="n">500 mL each</td><td>Daily calibration</td><td>—</td></tr>
+      <tr><td>Gram stain kit</td><td class="n">1</td><td>Purity confirmation</td><td>—</td></tr>
+      <tr><td>Zinc assay reagents and AAS standards</td><td class="n">1 set</td><td>Liquid zinc confirmation</td><td>—</td></tr>
+      <tr><td>Ethanol 70 % · disinfectant</td><td class="n">5 L</td><td>Bench and glassware</td><td>Flammable</td></tr>
+    </tbody>
+  </table>
+  <p class="warn" style="display:block">Cycloheximide and other antifungals are <b>not</b> used. No antifungal, no antibiotic and no heat treatment appears in any of the four NOVOLAB sheets. Do not order one.</p>
+
+  <h3>Media recipes — all per 1,000 mL, 15 g/L agar, autoclave 121 °C / 15 min, cool to 50 °C before acidifying</h3>
+
+  <div class="rx">
+    <h4>1 · Pikovskaya agar, aluminium phosphate version <span class="tag alt">ALTERED</span><span class="ref">PSB-01 §7 · ≈ 6 L</span></h4>
+    <div>
+      <table>
+        <thead><tr><th>Component</th><th class="n">Per litre</th></tr></thead>
+        <tbody>
+          <tr><td>Yeast extract</td><td class="n">0.5 g</td></tr>
+          <tr><td>Dextrose</td><td class="n">10 g</td></tr>
+          <tr><td><b>Aluminium phosphate, AlPO₄</b> — replaces tricalcium phosphate</td><td class="n">5 g</td></tr>
+          <tr><td>Ammonium sulphate</td><td class="n">0.5 g</td></tr>
+          <tr><td>Potassium chloride</td><td class="n">0.2 g</td></tr>
+          <tr><td>Magnesium sulphate</td><td class="n">0.1 g</td></tr>
+          <tr><td>MnSO₄ trace stock (see solutions)</td><td class="n">100 µL</td></tr>
+          <tr><td>FeSO₄ trace stock (see solutions)</td><td class="n">100 µL</td></tr>
+          <tr><td>Agar</td><td class="n">15 g</td></tr>
+        </tbody>
+      </table>
+      <p><b>pH:</b> 4.5 for peat, 5.5 for paddy, set after autoclaving. <b>Incubate</b> 28 °C, read daily to Day 7.</p>
+      <span class="altbox">Below about pH 5 tricalcium phosphate dissolves on its own, so an uninoculated standard plate clears and every colony scores positive. In acid soils phosphorus is fixed as aluminium and iron phosphates anyway, so AlPO₄ is both readable and closer to the field.</span>
+      <span class="note">Also prepare the <b>standard</b> Pikovskaya with Ca₃(PO₄)₂ 5 g/L at pH 7.0–7.2 for the paired §9 screen.</span>
+    </div>
+  </div>
+
+  <div class="rx">
+    <h4>2a · Jensen's agar, standard <span class="tag ok">AS WRITTEN</span><span class="ref">NFB-01 §7 · ≈ 6 L</span></h4>
+    <div>
+      <table>
+        <thead><tr><th>Component</th><th class="n">Per litre</th></tr></thead>
+        <tbody>
+          <tr><td>Sucrose</td><td class="n">20 g</td></tr>
+          <tr><td>Dipotassium hydrogen phosphate</td><td class="n">1 g</td></tr>
+          <tr><td>Magnesium sulphate heptahydrate</td><td class="n">0.5 g</td></tr>
+          <tr><td>Sodium chloride</td><td class="n">0.5 g</td></tr>
+          <tr><td>Iron(II) sulphate</td><td class="n">0.1 g</td></tr>
+          <tr><td>Sodium molybdate</td><td class="n">0.005 g</td></tr>
+          <tr><td>Calcium carbonate</td><td class="n">2 g</td></tr>
+          <tr><td>Agar</td><td class="n">15 g</td></tr>
+        </tbody>
+      </table>
+      <p><b>pH:</b> as prepared, no adjustment. <b>Incubate</b> 30 °C, read daily to Day 8. <b>No combined nitrogen.</b></p>
+      <span class="note">This version is the control, not an option. Without it, a thin recovery on the acid version cannot be interpreted.</span>
+    </div>
+  </div>
+
+  <div class="rx">
+    <h4>2b · Jensen's agar, carbonate-free <span class="tag alt">ALTERED</span><span class="ref">NFB-01 §7 · ≈ 6 L</span></h4>
+    <div>
+      <p>As recipe 2a, with two changes:</p>
+      <table>
+        <thead><tr><th>Change</th><th class="n">Value</th></tr></thead>
+        <tbody>
+          <tr><td>Calcium carbonate</td><td class="n">OMITTED</td></tr>
+          <tr><td>MES buffer, free acid</td><td class="n">50 mM</td></tr>
+          <tr><td>pH, set after autoclaving</td><td class="n">5.5</td></tr>
+        </tbody>
+      </table>
+      <span class="altbox">The 2 g/L calcium carbonate dissolves in acid and buffers the plate back to pH 7–8, so this medium cannot simply be acidified. The selective principle is the <b>absence of combined nitrogen</b>, not the carbonate: removing it keeps the selection intact and lets the pH hold. MES restores the buffering. Say exactly this in the report.</span>
+      <span class="warn">Expect a thin recovery here — many free-living nitrogen fixers are acid-sensitive. Report that as a finding, not as a failure.</span>
+    </div>
+  </div>
+
+  <div class="rx">
+    <h4>3 · Zinc solubilizing agar, zinc phosphate version <span class="tag alt">ALTERED</span><span class="ref">ZSB-01 §7 · ≈ 6 L</span></h4>
+    <div>
+      <table>
+        <thead><tr><th>Component</th><th class="n">Per litre</th></tr></thead>
+        <tbody>
+          <tr><td>Dextrose</td><td class="n">10 g</td></tr>
+          <tr><td>Ammonium sulphate</td><td class="n">1 g</td></tr>
+          <tr><td>Potassium chloride</td><td class="n">0.2 g</td></tr>
+          <tr><td>Dipotassium hydrogen phosphate</td><td class="n">0.1 g</td></tr>
+          <tr><td>Magnesium sulphate heptahydrate</td><td class="n">0.2 g</td></tr>
+          <tr><td><b>Zinc phosphate, Zn₃(PO₄)₂</b> — replaces zinc oxide</td><td class="n">1 g</td></tr>
+          <tr><td>Agar</td><td class="n">15 g</td></tr>
+        </tbody>
+      </table>
+      <p><b>pH 5.5 on both soils</b> — never 4.5 on this medium. <b>Incubate</b> 28 °C; Day 4 is the primary record, Day 7 recorded separately.</p>
+      <span class="altbox">Zinc oxide is amphoteric and clears below about pH 6 with no organism involved. Zinc phosphate is markedly less acid-soluble, but it is not insoluble — hence the mandatory liquid confirmation and the pH 5.5 floor.</span>
+      <span class="warn">This is the weakest medium in Plan 5. If the uninoculated blanks clear by Day 4, move this medium to the as-prepared pH and say so.</span>
+      <span class="note">Also prepare the <b>standard</b> zinc agar with ZnO 1 g/L at the sheet's pH for the paired §9 screen.</span>
+    </div>
+  </div>
+
+  <div class="rx">
+    <h4>4 · R2A agar, acid primary recovery <span class="tag ok">NO DEPARTURE</span><span class="ref">SISB-01 §7 · ≈ 14 L</span></h4>
+    <div>
+      <p>Prepare dehydrated R2A at full strength to the manufacturer's instructions. Autoclave, cool to 50 °C, acidify to <b>pH 4.5 (peat) or 5.5 (paddy)</b>. Incubate 28 °C, read daily up to 7 days.</p>
+      <span class="note">SISB-01 permits "tryptic soy agar or another suitable general bacterial medium" for primary recovery, and its §7 permits plates at the study-assigned pH. So this plate is fully inside the method — <b>nothing to declare</b> — and it doubles as the general acid-adapted collection. Pick broadly from it, not only for the silicate pipeline.</span>
+    </div>
+  </div>
+
+  <div class="rx">
+    <h4>5 · Silicate agar <span class="tag ok">AS WRITTEN</span><span class="ref">SISB-01 §9 · ≈ 4 L</span></h4>
+    <div>
+      <table>
+        <thead><tr><th>Component</th><th class="n">Per litre</th></tr></thead>
+        <tbody>
+          <tr><td>Dextrose</td><td class="n">10 g</td></tr>
+          <tr><td>Magnesium trisilicate</td><td class="n">2.5 g</td></tr>
+          <tr><td>Dipotassium hydrogen phosphate</td><td class="n">0.5 g</td></tr>
+          <tr><td>Magnesium sulphate heptahydrate</td><td class="n">0.4 g</td></tr>
+          <tr><td>Calcium carbonate</td><td class="n">0.1 g</td></tr>
+          <tr><td>Agar</td><td class="n">15 g</td></tr>
+        </tbody>
+      </table>
+      <p><b>pH as prepared</b> — do not adjust. <b>Incubate</b> 28 °C, in darkness, 7 days.</p>
+      <span class="warn">Never acidify this medium. Magnesium trisilicate weathers at low pH and produces a diffuse halo with no organism involved.</span>
+    </div>
+  </div>
+
+  <div class="rx">
+    <h4>6 · Tryptic soy agar <span class="tag ok">AS WRITTEN</span><span class="ref">§8 · ≈ 4 L</span></h4>
+    <div><p>To the manufacturer's instructions, pH as prepared, 28 °C. Used for purification alongside R2A, for working slopes and for the §9 viability plates.</p></div>
+  </div>
+
+  <h3>Solutions and stocks</h3>
+  <table>
+    <caption>Prepared solutions</caption>
+    <thead><tr><th>Solution</th><th>Preparation</th><th>Storage / use</th></tr></thead>
+    <tbody>
+      <tr><td><b>Saline diluent, 0.85 %</b></td><td>8.5 g NaCl in 1,000 mL distilled water. Dispense 90 mL into bottles and 9 mL into tubes. Autoclave 121 °C / 15 min.</td><td>Room temperature. §6 suspension and dilution series; inoculum washing.</td></tr>
+      <tr><td><b>MnSO₄ trace stock</b></td><td>0.1 g MnSO₄ in 100 mL distilled water. Filter-sterilise.</td><td>4 °C, 1 month. 100 µL per litre of Pikovskaya.</td></tr>
+      <tr><td><b>FeSO₄ trace stock</b></td><td>0.1 g FeSO₄·7H₂O in 100 mL distilled water. Filter-sterilise.</td><td><b>Make fresh for every batch</b> — it oxidises. 100 µL per litre.</td></tr>
+      <tr><td><b>MES buffer stock, 0.5 M</b></td><td>Dissolve MES free acid, adjust to pH 5.5 with NaOH, make to volume. Filter-sterilise.</td><td>4 °C. Add to 50 mM final in carbonate-free Jensen's.</td></tr>
+      <tr><td><b>Glycerol, 40 % sterile</b></td><td>40 mL glycerol + 60 mL distilled water. Autoclave 121 °C / 15 min.</td><td>Room temperature. Equal volume with culture = 20 % final.</td></tr>
+      <tr><td><b>Citrate buffer, 50 mM pH 4.0</b></td><td>Citric acid / sodium citrate to 50 mM, adjust to pH 4.0.</td><td>Autoclave separately; <b>re-check pH when cold</b>. pH profile.</td></tr>
+      <tr><td><b>Acetate buffer, 50 mM pH 5.0</b></td><td>Acetic acid / sodium acetate to 50 mM, adjust to pH 5.0.</td><td>As above.</td></tr>
+      <tr><td><b>MOPS buffer, 50 mM pH 7.0</b></td><td>MOPS to 50 mM, adjust to pH 7.0 with NaOH.</td><td>As above.</td></tr>
+      <tr><td><b>1/10 tryptic soy broth</b></td><td>One tenth the stated TSB mass per litre; split into three lots and buffer each as above.</td><td>pH profile only.</td></tr>
+      <tr><td><b>HCl 1 M, sterile</b></td><td>Dilute concentrated HCl into water, never the reverse. Autoclave or filter-sterilise.</td><td>Acidifying molten medium at 50 °C.</td></tr>
+      <tr><td><b>NaOH 1 M, sterile</b></td><td>40 g NaOH per litre. Autoclave.</td><td>pH correction.</td></tr>
+      <tr><td><b>McFarland 0.5 standard</b></td><td>Commercial, or 0.05 mL 1.175 % BaCl₂·2H₂O into 9.95 mL 1 % H₂SO₄.</td><td>Dark, room temperature. §9 inoculum turbidity.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============================ FLOWCHART ============================ -->
+<section id="flow" hidden>
+  <h2>Procedure flowchart</h2>
+  <p class="lede"><b>Click any box</b> to open that step in <b>Step-by-step</b>, with the actions written out. The whole run on one page, by week. Dashed amber boxes are decision points. Use your browser's print command to put this on paper.</p>
+  <div class="flowgrid">
+    <div class="col">
+      <h4>WEEK 1 · MEDIA</h4>
+      <p class="ct">Prepare and qualify the four media</p>
+      <div class="fb dec" data-go="s5" role="link" tabindex="0" title="Open step 5">QC the blanks<span class="c">week 1, before any soil</span></div>
+      <div class="fb" data-go="s6" role="link" tabindex="0" title="Open step 6">Pikovskaya + AlPO₄<span class="c">5 g/L · pH 4.5 / 5.5</span></div>
+      <div class="fb" data-go="s7" role="link" tabindex="0" title="Open step 7">Jensen's × 2 versions<span class="c">standard + pH 5.5 MES</span></div>
+      <div class="fb" data-go="s8" role="link" tabindex="0" title="Open step 8">Zinc + Zn₃(PO₄)₂<span class="c">1 g/L · pH 5.5 only</span></div>
+      <div class="fb ok" data-go="s9" role="link" tabindex="0" title="Open step 9">R2A at soil pH<span class="c">no departure · also the collection</span></div>
+      <div class="fb" data-go="s10" role="link" tabindex="0" title="Open step 10">Pour 20 mL, verify pH<span class="c">swirl mineral suspensions</span></div>
+    </div>
+    <div class="col">
+      <h4>WEEK 2 · PART A</h4>
+      <p class="ct">Primary isolation, four media</p>
+      <div class="fb" data-go="s11" role="link" tabindex="0" title="Open step 11">Receive, 4 °C<span class="c">process within 48 h</span></div>
+      <div class="fb" data-go="s12" role="link" tabindex="0" title="Open step 12">Soil pH + moisture<span class="c">sets the plate pH</span></div>
+      <div class="fb" data-go="s13" role="link" tabindex="0" title="Open step 13">10 g : 90 mL, 30 min<span class="c">180–200 rpm · peat: sonicate</span></div>
+      <div class="fb" data-go="s14" role="link" tabindex="0" title="Open step 14">Dilute to 10⁻⁶<span class="c">plate 10⁻² to 10⁻⁵</span></div>
+      <div class="fb" data-go="s15" role="link" tabindex="0" title="Open step 15">Spread 100 µL × 600<span class="c">3 plates per dilution</span></div>
+      <div class="fb" data-go="s16" role="link" tabindex="0" title="Open step 16">Incubate, read per medium<span class="c">28 °C and 30 °C</span></div>
+      <div class="fb" data-go="s17" role="link" tabindex="0" title="Open step 17">Record, photograph, pick<span class="c">code at the plate</span></div>
+    </div>
+    <div class="col">
+      <h4>WEEKS 3–6</h4>
+      <p class="ct">Purify and preserve</p>
+      <div class="fb" data-go="s18" role="link" tabindex="0" title="Open step 18">Purify, 3 rounds<span class="c">TSA or R2A · 28 °C</span></div>
+      <div class="fb" data-go="s18" role="link" tabindex="0" title="Open step 18">Jensen's: extra types<span class="c">NFB-01 §8</span></div>
+      <div class="fb" data-go="s18" role="link" tabindex="0" title="Open step 18">Gram stain, assign ID<span class="c">≈ 65 isolates</span></div>
+      <div class="fb" data-go="s19" role="link" tabindex="0" title="Open step 19">Freeze, 2 vials<span class="c">20 % glycerol · −80 °C</span></div>
+    </div>
+    <div class="col">
+      <h4>WEEKS 6–7</h4>
+      <p class="ct">pH growth profile</p>
+      <div class="fb" data-go="s20" role="link" tabindex="0" title="Open step 20">Buffer at pH 4 / 5 / 7<span class="c">50 mM · never acid drops</span></div>
+      <div class="fb" data-go="s20" role="link" tabindex="0" title="Open step 20">96-well, OD₆₀₀<span class="c">0, 24, 48, 72 h</span></div>
+      <div class="fb" data-go="s20" role="link" tabindex="0" title="Open step 20">Blank at every pH<span class="c">subtract separately</span></div>
+      <div class="fb" data-go="s20" role="link" tabindex="0" title="Open step 20">Acidophile or tolerant<span class="c">descriptive, not a gate</span></div>
+    </div>
+    <div class="col">
+      <h4>WEEKS 8–14 · PART B</h4>
+      <p class="ct">§9 screening on both media</p>
+      <div class="fb" data-go="s21" role="link" tabindex="0" title="Open step 21">Wash twice, 0.5 McFarland<span class="c">5 µL on three plates</span></div>
+      <div class="fb dec" data-go="s22" role="link" tabindex="0" title="Open step 22">Altered AND standard<span class="c">6 plates per isolate per function</span></div>
+      <div class="fb" data-go="s23" role="link" tabindex="0" title="Open step 23">SI = zone ÷ colony<span class="c">zone includes the colony</span></div>
+      <div class="fb" data-go="s24" role="link" tabindex="0" title="Open step 24">Nitrogen: two passages<span class="c">fresh nitrogen-free medium</span></div>
+      <div class="fb" data-go="s25" role="link" tabindex="0" title="Open step 25">Zinc: liquid confirmation<span class="c">vs a pH-matched blank</span></div>
+      <div class="fb" data-go="s22" role="link" tabindex="0" title="Open step 22">Silicate: as-prepared pH<span class="c">darkness · 7 days</span></div>
+    </div>
+    <div class="col">
+      <h4>WEEKS 14–18</h4>
+      <p class="ct">Records and handover</p>
+      <div class="fb" data-go="s27" role="link" tabindex="0" title="Open step 27">Rank the isolates<span class="c">functions × index strength</span></div>
+      <div class="fb" data-go="s26" role="link" tabindex="0" title="Open step 26">Variant record<span class="c">no optional fields</span></div>
+      <div class="fb" data-go="s26" role="link" tabindex="0" title="Open step 26">Declare 3 changes<span class="c">and what is unchanged</span></div>
+      <div class="fb" data-go="s27" role="link" tabindex="0" title="Open step 27">Two slopes from the master<span class="c">+ manifest · confirm growth</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ BUDGET ============================ -->
+<!-- ============================ COST ============================ -->
+<section id="cost" hidden>
+  <h2>Estimated quantity and cost</h2>
+  <p class="lede">Everything this project consumes, from week 0 to handover, in the format of the
+  faculty's <span class="k">Plan perbelanjaan bahan luak</span> sheet. Quantities are sized from the
+  run itself: 2 soils, 10 samples, about 1,570 plates and 46 L of medium. Prices are planning
+  estimates, not quotations.</p>
+
+  <div class="cards">
+    <div class="card"><div class="big">RM 5,725</div><div class="lbl">Bahan kimia</div><div class="sm">36 items</div></div>
+    <div class="card"><div class="big">RM 6,796</div><div class="lbl">Bahan penyelidikan</div><div class="sm">37 items</div></div>
+    <div class="card"><div class="big">RM 12,521</div><div class="lbl">Jumlah keseluruhan</div><div class="sm">consumables, whole project</div></div>
+    <div class="card"><div class="big">46 L</div><div class="lbl">medium</div><div class="sm">R2A is the largest share</div></div>
+  </div>
+
+  <span class="note"><b>Make the three altered media from components.</b> Dehydrated
+  <b>Pikovskaya's agar</b> already contains tricalcium phosphate, so it cannot be converted to the
+  AlPO₄ version — buy it only if you also want ready-made standard comparator plates.
+  <b>Ashby's mannitol</b> is not Jensen's, and <b>Aleksandrow agar</b> is a potassium-solubilising
+  medium, not SISB-01's magnesium trisilicate agar. Neither substitutes. Everything in the table
+  below is weighed out individually, which is why the salt list is long and cheap.</span>
+
+  <table>
+    <caption>Fasa 1 (pembelian) · Bahan kimia</caption>
+    <thead><tr><th class="n">Bil</th><th>Detail item</th><th>Spesifikasi</th>
+      <th>Kod OUM</th><th class="n">Jumlah unit</th>
+      <th class="n">Anggaran harga<br>mengikut kod OUM (RM)</th>
+      <th class="n">Jumlah<br>keseluruhan (RM)</th></tr></thead>
+    <tbody>
+      <tr><td class="n">1</td><td>Aluminium phosphate, AlPO₄<span class="sp">Pikovskaya, altered · 20 g needed</span></td><td>AR grade, 100 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">250</td><td class="n">250</td></tr>
+      <tr><td class="n">2</td><td>Zinc phosphate, Zn₃(PO₄)₂<span class="sp">Zinc agar, altered · 4 g needed</span></td><td>AR grade, 100 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">280</td><td class="n">280</td></tr>
+      <tr><td class="n">3</td><td>Magnesium trisilicate<span class="sp">Silicate agar · 10 g needed</span></td><td>AR / Ph. Eur., 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">120</td><td class="n">120</td></tr>
+      <tr><td class="n">4</td><td>Tricalcium phosphate, Ca₃(PO₄)₂<span class="sp">Standard Pikovskaya, §9 paired screen</span></td><td>AR grade, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">120</td><td class="n">120</td></tr>
+      <tr><td class="n">5</td><td>Zinc oxide, ZnO<span class="sp">Standard zinc agar, §9 paired screen</span></td><td>AR grade, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">90</td><td class="n">90</td></tr>
+      <tr><td class="n">6</td><td>Calcium carbonate, CaCO₃<span class="sp">Standard Jensen's · 12.4 g needed</span></td><td>AR grade, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">60</td><td class="n">60</td></tr>
+      <tr><td class="n">7</td><td>MES free acid<span class="sp">Carbonate-free Jensen's, 50 mM · 58.6 g</span></td><td>≥99 %, 100 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">400</td><td class="n">400</td></tr>
+      <tr><td class="n">8</td><td>MOPS<span class="sp">pH 7 buffer, growth profile</span></td><td>≥99 %, 100 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">280</td><td class="n">280</td></tr>
+      <tr><td class="n">9</td><td>R2A agar, dehydrated<span class="sp">14 L primary recovery · 255 g</span></td><td>500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">420</td><td class="n">420</td></tr>
+      <tr><td class="n">10</td><td>Tryptic soy agar, dehydrated<span class="sp">4 L purification and slopes · 160 g</span></td><td>500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">300</td><td class="n">300</td></tr>
+      <tr><td class="n">11</td><td>Tryptic soy broth, dehydrated<span class="sp">1/10 strength, pH profile</span></td><td>500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">280</td><td class="n">280</td></tr>
+      <tr><td class="n">12</td><td>Agar, bacteriological<span class="sp">All four poured media · 420 g</span></td><td>500 g</td><td class="mono">BOTOL</td><td class="n">2</td><td class="n">250</td><td class="n">500</td></tr>
+      <tr><td class="n">13</td><td>Yeast extract<span class="sp">Pikovskaya</span></td><td>Bacteriological, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">180</td><td class="n">180</td></tr>
+      <tr><td class="n">14</td><td>Dextrose (glucose)<span class="sp">Pikovskaya, zinc, silicate · 160 g</span></td><td>AR grade, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">90</td><td class="n">90</td></tr>
+      <tr><td class="n">15</td><td>Sucrose<span class="sp">Jensen's, both versions · 240 g</span></td><td>AR grade, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">60</td><td class="n">60</td></tr>
+      <tr><td class="n">16</td><td>Dipotassium hydrogen phosphate, K₂HPO₄<span class="sp">Jensen's, zinc, silicate · 14.6 g</span></td><td>AR grade, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">90</td><td class="n">90</td></tr>
+      <tr><td class="n">17</td><td>Potassium chloride, KCl<span class="sp">Pikovskaya, zinc agar</span></td><td>AR grade, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">60</td><td class="n">60</td></tr>
+      <tr><td class="n">18</td><td>Magnesium sulphate heptahydrate<span class="sp">Four media · 9.4 g</span></td><td>AR grade, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">80</td><td class="n">80</td></tr>
+      <tr><td class="n">19</td><td>Ammonium sulphate<span class="sp">Pikovskaya, zinc agar</span></td><td>AR grade, 1 kg</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">90</td><td class="n">90</td></tr>
+      <tr><td class="n">20</td><td>Sodium chloride<span class="sp">0.85 % saline diluent · 66 g</span></td><td>AR grade, 1 kg</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">40</td><td class="n">40</td></tr>
+      <tr><td class="n">21</td><td>Iron(II) sulphate heptahydrate<span class="sp">Jensen's; Pikovskaya trace stock</span></td><td>AR grade, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">80</td><td class="n">80</td></tr>
+      <tr><td class="n">22</td><td>Manganese sulphate, MnSO₄<span class="sp">Pikovskaya trace stock</span></td><td>AR grade, 250 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">90</td><td class="n">90</td></tr>
+      <tr><td class="n">23</td><td>Sodium molybdate, Na₂MoO₄<span class="sp">Jensen's</span></td><td>AR grade, 100 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">150</td><td class="n">150</td></tr>
+      <tr><td class="n">24</td><td>Glycerol<span class="sp">20 % cryopreservation, 130 vials</span></td><td>AR grade, 500 mL</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">60</td><td class="n">60</td></tr>
+      <tr><td class="n">25</td><td>Citric acid<span class="sp">pH 4 buffer, growth profile</span></td><td>AR grade, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">70</td><td class="n">70</td></tr>
+      <tr><td class="n">26</td><td>Sodium citrate<span class="sp">pH 4 buffer, growth profile</span></td><td>AR grade, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">80</td><td class="n">80</td></tr>
+      <tr><td class="n">27</td><td>Glacial acetic acid<span class="sp">pH 5 buffer, growth profile</span></td><td>AR grade, 500 mL</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">60</td><td class="n">60</td></tr>
+      <tr><td class="n">28</td><td>Sodium acetate<span class="sp">pH 5 buffer, growth profile</span></td><td>AR grade, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">90</td><td class="n">90</td></tr>
+      <tr><td class="n">29</td><td>Hydrochloric acid, 37 %<span class="sp">1 M, acidifying molten medium</span></td><td>AR grade, 2.5 L</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">120</td><td class="n">120</td></tr>
+      <tr><td class="n">30</td><td>Sodium hydroxide pellets<span class="sp">1 M, pH correction</span></td><td>AR grade, 500 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">45</td><td class="n">45</td></tr>
+      <tr><td class="n">31</td><td>Ethanol, 95 %<span class="sp">70 % bench and glassware disinfectant</span></td><td>AR grade, 2.5 L</td><td class="mono">BOTOL</td><td class="n">2</td><td class="n">90</td><td class="n">180</td></tr>
+      <tr><td class="n">32</td><td>pH calibration buffer<span class="sp">Daily calibration, both meters</span></td><td>pH 4.0, 7.0, 10.0 · 500 mL each</td><td class="mono">BOTOL</td><td class="n">3</td><td class="n">60</td><td class="n">180</td></tr>
+      <tr><td class="n">33</td><td>Gram stain kit<span class="sp">Purity confirmation, §8</span></td><td>Crystal violet, iodine, decolouriser, safranin</td><td class="mono">KIT</td><td class="n">1</td><td class="n">180</td><td class="n">180</td></tr>
+      <tr><td class="n">34</td><td>Zinc standard solution<span class="sp">Liquid zinc confirmation, §9</span></td><td>1,000 mg/L, 500 mL</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">180</td><td class="n">180</td></tr>
+      <tr><td class="n">35</td><td>Zincon or dithizone reagent<span class="sp">Colourimetric zinc assay</span></td><td>25 g</td><td class="mono">BOTOL</td><td class="n">1</td><td class="n">250</td><td class="n">250</td></tr>
+      <tr><td class="n">36</td><td>McFarland 0.5 turbidity standard<span class="sp">§9 inoculum turbidity</span></td><td>Commercial set</td><td class="mono">SET</td><td class="n">1</td><td class="n">120</td><td class="n">120</td></tr>
+      <tr class="sum"><td class="n"></td><td>JUMLAH</td><td></td><td></td>
+        <td class="n">40</td><td class="n"></td><td class="n">5,725</td></tr>
+    </tbody>
+  </table>
+
+  <table>
+    <caption>Fasa 1 (pembelian) · Bahan penyelidikan</caption>
+    <thead><tr><th class="n">Bil</th><th>Detail item</th><th>Spesifikasi</th>
+      <th>Kod OUM</th><th class="n">Jumlah unit</th>
+      <th class="n">Anggaran harga<br>mengikut kod OUM (RM)</th>
+      <th class="n">Jumlah<br>keseluruhan (RM)</th></tr></thead>
+    <tbody>
+      <tr><td class="n">1</td><td>Petri dish, disposable<span class="sp">1,900 dishes · 1,570 needed</span></td><td>Plastic, sterile, 90 mm, case of 500</td><td class="mono">KOTAK</td><td class="n">4</td><td class="n">180</td><td class="n">720</td></tr>
+      <tr><td class="n">2</td><td>Schott (media) bottle<span class="sp">46 L of medium in batches</span></td><td>Borosilicate, 1 L, screw cap</td><td class="mono">UNIT</td><td class="n">12</td><td class="n">45</td><td class="n">540</td></tr>
+      <tr><td class="n">3</td><td>Schott (media) bottle<span class="sp">Buffers, saline, glycerol</span></td><td>Borosilicate, 500 mL, screw cap</td><td class="mono">UNIT</td><td class="n">6</td><td class="n">30</td><td class="n">180</td></tr>
+      <tr><td class="n">4</td><td>Erlenmeyer (conical) flask<span class="sp">Soil suspensions, §6</span></td><td>Borosilicate glass, 250 mL</td><td class="mono">UNIT</td><td class="n">20</td><td class="n">15</td><td class="n">300</td></tr>
+      <tr><td class="n">5</td><td>Universal bottle<span class="sp">9 mL dilution blanks, reused</span></td><td>Glass, 28 mL, screw cap</td><td class="mono">UNIT</td><td class="n">100</td><td class="n">4</td><td class="n">400</td></tr>
+      <tr><td class="n">6</td><td>Screw-cap culture tube<span class="sp">Working and handover slopes</span></td><td>16 × 125 mm, for agar slopes</td><td class="mono">UNIT</td><td class="n">200</td><td class="n">1.50</td><td class="n">300</td></tr>
+      <tr><td class="n">7</td><td>Cryovial<span class="sp">2 vials × ≈ 65 isolates</span></td><td>2 mL, internal thread, pack of 100</td><td class="mono">PEK</td><td class="n">2</td><td class="n">120</td><td class="n">240</td></tr>
+      <tr><td class="n">8</td><td>Cryo box<span class="sp">Two per freezer location</span></td><td>81-place, with rack</td><td class="mono">UNIT</td><td class="n">4</td><td class="n">40</td><td class="n">160</td></tr>
+      <tr><td class="n">9</td><td>96-well microplate<span class="sp">pH growth profile</span></td><td>Flat bottom, sterile</td><td class="mono">UNIT</td><td class="n">20</td><td class="n">12</td><td class="n">240</td></tr>
+      <tr><td class="n">10</td><td>Microplate sealing film<span class="sp">pH growth profile</span></td><td>Sterile, pack of 100</td><td class="mono">PEK</td><td class="n">1</td><td class="n">120</td><td class="n">120</td></tr>
+      <tr><td class="n">11</td><td>Inoculating loop, 1 µL<span class="sp">Picking and purification streaks</span></td><td>Sterile, disposable, pack of 500</td><td class="mono">PEK</td><td class="n">4</td><td class="n">80</td><td class="n">320</td></tr>
+      <tr><td class="n">12</td><td>Micropipette tips<span class="sp">Dilution series, plating</span></td><td>1000 µL, pack of 1000</td><td class="mono">PEK</td><td class="n">3</td><td class="n">40</td><td class="n">120</td></tr>
+      <tr><td class="n">13</td><td>Micropipette tips<span class="sp">Dilution series, plating</span></td><td>200 µL, pack of 1000</td><td class="mono">PEK</td><td class="n">3</td><td class="n">35</td><td class="n">105</td></tr>
+      <tr><td class="n">14</td><td>Micropipette tips<span class="sp">§9 spot inoculation, 5 µL</span></td><td>20 µL, filter, pack of 1000</td><td class="mono">PEK</td><td class="n">3</td><td class="n">35</td><td class="n">105</td></tr>
+      <tr><td class="n">15</td><td>Microcentrifuge tube<span class="sp">Inoculum washes</span></td><td>1.5 mL, PP, pack of 500</td><td class="mono">PEK</td><td class="n">1</td><td class="n">40</td><td class="n">40</td></tr>
+      <tr><td class="n">16</td><td>Centrifuge tube, conical<span class="sp">Inoculum washes, §9</span></td><td>15 mL, PP, sterile, pack of 50</td><td class="mono">PEK</td><td class="n">4</td><td class="n">30</td><td class="n">120</td></tr>
+      <tr><td class="n">17</td><td>Centrifuge tube, conical<span class="sp">Soil suspensions</span></td><td>50 mL, PP, sterile, pack of 25</td><td class="mono">PEK</td><td class="n">4</td><td class="n">25</td><td class="n">100</td></tr>
+      <tr><td class="n">18</td><td>Serological pipette<span class="sp">§6 dilution transfers</span></td><td>10 mL, sterile, individually wrapped</td><td class="mono">UNIT</td><td class="n">500</td><td class="n">0.80</td><td class="n">400</td></tr>
+      <tr><td class="n">19</td><td>Pipette controller<span class="sp">Serological pipettes</span></td><td>Motorised or bulb</td><td class="mono">UNIT</td><td class="n">1</td><td class="n">150</td><td class="n">150</td></tr>
+      <tr><td class="n">20</td><td>Cell spreader<span class="sp">One method for the whole study</span></td><td>L-shaped, glass or disposable</td><td class="mono">UNIT</td><td class="n">8</td><td class="n">8</td><td class="n">64</td></tr>
+      <tr><td class="n">21</td><td>Cuvette, disposable<span class="sp">Turbidity and zinc assay</span></td><td>PS, 10 mm path, pack of 100</td><td class="mono">PEK</td><td class="n">3</td><td class="n">40</td><td class="n">120</td></tr>
+      <tr><td class="n">22</td><td>Parafilm M<span class="sp">Acid plates dry and drift if unsealed</span></td><td>4 in × 125 ft roll</td><td class="mono">GULUNG</td><td class="n">4</td><td class="n">150</td><td class="n">600</td></tr>
+      <tr><td class="n">23</td><td>Autoclave indicator tape<span class="sp">Every media load</span></td><td>19 mm × 50 m</td><td class="mono">GULUNG</td><td class="n">2</td><td class="n">25</td><td class="n">50</td></tr>
+      <tr><td class="n">24</td><td>Aluminium foil<span class="sp">Flask and bottle caps</span></td><td>30 cm × 7.6 m roll</td><td class="mono">GULUNG</td><td class="n">4</td><td class="n">15</td><td class="n">60</td></tr>
+      <tr><td class="n">25</td><td>Cotton wool, non-absorbent<span class="sp">Plugs</span></td><td>500 g roll</td><td class="mono">GULUNG</td><td class="n">2</td><td class="n">20</td><td class="n">40</td></tr>
+      <tr><td class="n">26</td><td>Nitrile gloves<span class="sp">All bench work</span></td><td>Powder-free, box of 100</td><td class="mono">KOTAK</td><td class="n">10</td><td class="n">25</td><td class="n">250</td></tr>
+      <tr><td class="n">27</td><td>Face mask<span class="sp">General bench work</span></td><td>3-ply, box of 50</td><td class="mono">KOTAK</td><td class="n">4</td><td class="n">10</td><td class="n">40</td></tr>
+      <tr><td class="n">28</td><td>N95 / FFP2 dust mask<span class="sp">Weighing mineral powders</span></td><td>Box of 20</td><td class="mono">KOTAK</td><td class="n">1</td><td class="n">80</td><td class="n">80</td></tr>
+      <tr><td class="n">29</td><td>Autoclave bag, biohazard<span class="sp">All cultures autoclaved before disposal</span></td><td>Pack of 100</td><td class="mono">PEK</td><td class="n">2</td><td class="n">60</td><td class="n">120</td></tr>
+      <tr><td class="n">30</td><td>Whatman filter paper<span class="sp">Trace stock filtration</span></td><td>Grade No. 1, 150 mm, box of 100</td><td class="mono">KOTAK</td><td class="n">2</td><td class="n">90</td><td class="n">180</td></tr>
+      <tr><td class="n">31</td><td>pH indicator paper<span class="sp">Quick checks only</span></td><td>Universal, pH 1–14, 100 strips</td><td class="mono">PEK</td><td class="n">2</td><td class="n">25</td><td class="n">50</td></tr>
+      <tr><td class="n">32</td><td>Weighing boat<span class="sp">Mineral and salt weighing</span></td><td>PS, 100 mL, pack of 500</td><td class="mono">PEK</td><td class="n">1</td><td class="n">50</td><td class="n">50</td></tr>
+      <tr><td class="n">33</td><td>Magnetic stir bar<span class="sp">Keeping mineral suspensions even</span></td><td>PTFE, 25 mm</td><td class="mono">UNIT</td><td class="n">4</td><td class="n">8</td><td class="n">32</td></tr>
+      <tr><td class="n">34</td><td>Measuring cylinder<span class="sp">Media preparation</span></td><td>Glass, 100 mL</td><td class="mono">UNIT</td><td class="n">2</td><td class="n">25</td><td class="n">50</td></tr>
+      <tr><td class="n">35</td><td>Measuring cylinder<span class="sp">Media preparation</span></td><td>Glass, 1,000 mL</td><td class="mono">UNIT</td><td class="n">2</td><td class="n">45</td><td class="n">90</td></tr>
+      <tr><td class="n">36</td><td>Beaker<span class="sp">Soil slurries, pH</span></td><td>Borosilicate glass, 250 mL</td><td class="mono">UNIT</td><td class="n">10</td><td class="n">10</td><td class="n">100</td></tr>
+      <tr><td class="n">37</td><td>Digital calliper<span class="sp">Colony and zone diameters</span></td><td>0.1 mm resolution</td><td class="mono">UNIT</td><td class="n">2</td><td class="n">80</td><td class="n">160</td></tr>
+      <tr class="sum"><td class="n"></td><td>JUMLAH</td><td></td><td></td>
+        <td class="n">957</td><td class="n"></td><td class="n">6,796</td></tr>
+    </tbody>
+  </table>
+
+  <table>
+    <caption>Jumlah projek</caption>
+    <tbody>
+      <tr><td>Bahan kimia</td><td class="n">RM 5,725</td></tr>
+      <tr><td>Bahan penyelidikan</td><td class="n">RM 6,796</td></tr>
+      <tr class="sum"><td>JUMLAH KESELURUHAN PROJEK</td><td class="n">RM 12,521</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Equipment — confirm availability before week 1</h3>
+  <p class="lede">Capital items, <b>not</b> counted in the project total above. A price is shown only
+  where the item is likely to be missing and would have to be bought.</p>
+  <table>
+    <thead><tr><th>Item</th><th class="n">RM if bought</th></tr></thead>
+    <tbody>
+      <tr><td>pH meter with <b>flat-surface</b> electrode<span class="sp">Plate pH is read on a set plate — a standard probe cannot do this</span></td><td class="n">≈ 3,500</td></tr>
+      <tr><td>Ultrasonic bath<span class="sp">Peat suspensions, 1 min, §6 deviation</span></td><td class="n">≈ 1,800</td></tr>
+      <tr><td>Colony counter with illuminated base<span class="sp">Zone edges on opaque mineral plates</span></td><td class="n">≈ 900</td></tr>
+      <tr><td>Dark incubator or opaque enclosure, 28 °C<span class="sp">A lined box inside the existing incubator will do</span></td><td class="n">—</td></tr>
+      <tr><td>Microplate reader, OD₆₀₀<span class="sp">pH growth profile, 20 plates over 72 h</span></td><td class="n">—</td></tr>
+      <tr><td>Refrigerated benchtop centrifuge<span class="sp">≈ 5,000 × g — washing the §9 inoculum</span></td><td class="n">—</td></tr>
+      <tr><td>−80 °C freezer, second location<span class="sp">Duplicate cryovials must not sit in one freezer</span></td><td class="n">—</td></tr>
+      <tr><td>AAS or ICP-OES<span class="sp">Access only — dissolved zinc confirmation</span></td><td class="n">—</td></tr>
+      <tr class="sum"><td>If every priced item had to be bought</td><td class="n">≈ 6,200</td></tr>
+    </tbody>
+  </table>
+
+  <span class="warn"><b>The flat-surface pH electrode is the one that stops the study.</b>
+  Plan 5 reads pH on a <b>set plate</b> at every batch and at the week-1 qualification.
+  A standard probe cannot do it. If the lab does not own one, order it first.</span>
+
+  <h3>What drives the cost</h3>
+  <table>
+    <thead><tr><th>Driver</th><th class="n">RM</th><th>Note</th></tr></thead>
+    <tbody>
+      <tr><td>Petri dishes, 1,900</td><td class="n">720</td>
+        <td>Driven by §9 screening, which cannot be cut. Dropping the standard Jensen's primary control saves 120 plates, about RM 45.</td></tr>
+      <tr><td>Dehydrated media: R2A, TSA, TSB</td><td class="n">1,000</td>
+        <td>R2A at 14 L is the largest single medium, and it doubles as the acid-adapted collection.</td></tr>
+      <tr><td>MES and MOPS buffers</td><td class="n">680</td>
+        <td>MES is not optional: without it the carbonate-free Jensen's will not hold pH 5.5.</td></tr>
+      <tr><td>The substituted minerals and their comparators</td><td class="n">670</td>
+        <td>AlPO₄, Zn₃(PO₄)₂, trisilicate, plus Ca₃(PO₄)₂ and ZnO for the paired screen. This is what Plan 5 costs as a design.</td></tr>
+      <tr><td>Cryovials, slopes, loops, plates</td><td class="n">1,060</td>
+        <td>Scales with the isolate count. 65 isolates is an estimate — if recovery is thin, this falls.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="bud" hidden>
+  <h2>Plate budget, volumes and declarations</h2>
+
+  <div class="cards">
+    <div class="card"><div class="big">600</div><div class="lbl">primary plates</div><div class="sm">four media, 10 samples</div></div>
+    <div class="card"><div class="big">1,570</div><div class="lbl">plates in all</div><div class="sm">order 1,900 dishes</div></div>
+    <div class="card"><div class="big">46 L</div><div class="lbl">medium</div><div class="sm">R2A is the largest share</div></div>
+    <div class="card"><div class="big">65</div><div class="lbl">isolates</div><div class="sm">carried into §9 screening</div></div>
+    <div class="card"><div class="big">16–18</div><div class="lbl">weeks</div><div class="sm">bench time</div></div>
+  </div>
+
+  <table>
+    <caption>Plate budget</caption>
+    <thead><tr><th>Stage</th><th class="n">Plates</th><th>Basis</th></tr></thead>
+    <tbody>
+      <tr><td>Pikovskaya + AlPO₄, primary</td><td class="n">120</td><td>4 dilutions × 3 plates × 10 samples</td></tr>
+      <tr><td>Jensen's, primary, two versions</td><td class="n">240</td><td>as above, doubled</td></tr>
+      <tr><td>Zinc + Zn₃(PO₄)₂, primary</td><td class="n">120</td><td>as above</td></tr>
+      <tr><td>R2A acid recovery, primary</td><td class="n">120</td><td>as above</td></tr>
+      <tr><td>Purification</td><td class="n">260</td><td>≈ 65 isolates × 4 rounds</td></tr>
+      <tr><td>§9 screening, altered + standard</td><td class="n">480</td><td>6 plates per isolate per function, nitrogen doubled</td></tr>
+      <tr><td>Viability and spot controls</td><td class="n">130</td><td></td></tr>
+      <tr><td>QC, sterility and repeats</td><td class="n">100</td><td>including the week-1 blank qualification</td></tr>
+      <tr class="sum"><td>Total</td><td class="n">≈ 1,570</td><td>order <b>1,900</b> dishes</td></tr>
+    </tbody>
+  </table>
+
+  <table>
+    <caption>Medium volumes, at 50 plates per litre</caption>
+    <thead><tr><th>Medium</th><th class="n">Volume</th></tr></thead>
+    <tbody>
+      <tr><td>Pikovskaya + AlPO₄, and standard Ca₃(PO₄)₂ for the paired screen</td><td class="n">≈ 6 L</td></tr>
+      <tr><td>Jensen's, standard</td><td class="n">≈ 6 L</td></tr>
+      <tr><td>Jensen's, carbonate-free</td><td class="n">≈ 6 L</td></tr>
+      <tr><td>Zinc agar, Zn₃(PO₄)₂ and standard ZnO</td><td class="n">≈ 6 L</td></tr>
+      <tr><td>R2A, acid and neutral</td><td class="n">≈ 14 L</td></tr>
+      <tr><td>Silicate agar</td><td class="n">≈ 4 L</td></tr>
+      <tr><td>Tryptic soy agar</td><td class="n">≈ 4 L</td></tr>
+      <tr class="sum"><td>Total</td><td class="n">≈ 46 L</td></tr>
+    </tbody>
+  </table>
+
+  <h3>What is declared, and what is not</h3>
+  <table>
+    <thead><tr><th>Item</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>AlPO₄ 5 g/L replacing Ca₃(PO₄)₂ in Pikovskaya</td><td><span class="tag alt">DECLARED</span> formulation change</td></tr>
+      <tr><td>Carbonate-free Jensen's, 50 mM MES, pH 5.5</td><td><span class="tag alt">DECLARED</span> formulation change</td></tr>
+      <tr><td>Zn₃(PO₄)₂ 1 g/L replacing ZnO, plus mandatory liquid confirmation</td><td><span class="tag alt">DECLARED</span> formulation change</td></tr>
+      <tr><td>Isolation at pH 4.5 / 5.5</td><td><span class="tag alt">DECLARED</span> under each sheet's §7 research-variant clause</td></tr>
+      <tr><td>1 min bath sonication of peat suspensions</td><td><span class="tag alt">DECLARED</span> deviation from §6</td></tr>
+      <tr><td>Acid-pH R2A primary recovery for the silicate medium</td><td><span class="tag ok">NOTHING TO DECLARE</span> — inside SISB-01</td></tr>
+      <tr><td>Architecture: direct isolation onto the screening medium</td><td><span class="tag ok">AS WRITTEN</span></td></tr>
+      <tr><td>§6 dilution, §8 purification, §9 screening</td><td><span class="tag ok">AS WRITTEN</span></td></tr>
+      <tr><td>Measurements, controls, SI formula, records, report</td><td><span class="tag ok">AS WRITTEN</span></td></tr>
+    </tbody>
+  </table>
+
+  <h3>Open items</h3>
+  <ol class="steps" style="margin-top:6px">
+    <li><b>No positive reference isolate.</b> Three media have no validation history and no published index benchmark. Ask Novoklon to supply a characterised phosphate solubilizer and zinc solubilizer, and any acceptance range they apply to the index.</li>
+    <li><b>The zinc medium may still be unreadable.</b> Zinc phosphate is less acid-soluble than zinc oxide, not insoluble. The week-1 blank qualification decides whether this medium runs at pH 5.5 or at the as-prepared pH.</li>
+    <li><b>Thin nitrogen recovery is likely.</b> Many free-living nitrogen fixers are acid-sensitive. The standard version exists so that a thin acid result can be read as a finding rather than a failure.</li>
+    <li><b>A plate screen cannot confirm nitrogen fixation.</b> Acetylene reduction or a nifH assay is outside this project — state it as a limitation.</li>
+    <li><b>The 14-day plate storage cap</b> is a working assumption in this protocol, not a figure taken from the sheets.</li>
+  </ol>
+</section>
+
+<footer>
+  <p><b>Plan 5 bench protocol.</b> Prepared for the Novoklon × Politeknik Nilai collaboration, 10 December 2026. This protocol follows NOVOLAB-PSB-01, -NFB-01, -ZSB-01 and -SISB-01, revision 1.1 (15 March 2026); it does not replace them. Work from the method sheets at the bench and use this for planning, ordering and the declaration.</p>
+</footer>
+
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('nav button'));
+  function show(id){
+    tabs.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===id);});
+    ['proc','vid','sim','how','mat','rea','flow','cost','bud'].forEach(function(s){
+      var el=document.getElementById(s); if(el) el.hidden = (s!==id);
+    });
+    try{ if(location.hash.slice(1)!==id) history.replaceState(null,'','#'+id); }catch(e){}
+    window.scrollTo(0,0);
+  }
+  tabs.forEach(function(b){ b.addEventListener('click',function(){ show(b.dataset.t); }); });
+  function goStep(id){
+    show('how');
+    var el=document.getElementById(id);
+    if(el){ try{ history.replaceState(null,'','#'+id); }catch(e){}
+      el.scrollIntoView({block:'start'});
+      el.classList.remove('hit'); void el.offsetWidth; el.classList.add('hit'); }
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest ? e.target.closest('.fb[data-go]') : null;
+    if(b) goStep(b.dataset.go);
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key!=='Enter'&&e.key!==' ') return;
+    var b=e.target.closest ? e.target.closest('.fb[data-go]') : null;
+    if(b){ e.preventDefault(); goStep(b.dataset.go); }
+  });
+  function fromHash(){ var h=location.hash.slice(1); show(['proc','vid','sim','how','mat','rea','flow','cost','bud'].indexOf(h)>-1?h:'proc'); }
+  window.addEventListener('hashchange',fromHash);
+  fromHash();
+})();
+</script>
+</body>
+</html>
